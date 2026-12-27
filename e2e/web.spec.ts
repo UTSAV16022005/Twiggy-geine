@@ -759,6 +759,7 @@ test("numbered offers can be recalled by position and a new chat forgets them", 
   await expect(page.locator(".summary").last()).toContainText(name);
   await expect(button(page, /Place order/)).toBeEnabled();
   await button(page, "New chat").click();
+  await expect(page.locator(".welcome")).toBeVisible();
   await say(page, "Add option 2");
   await expect(
     page.getByText(/don’t have any numbered suggestions/),
