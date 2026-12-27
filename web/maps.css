@@ -1,0 +1,232 @@
+.mapFrame {
+  position: relative;
+  isolation: isolate;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #dddcd2;
+}
+.atlas {
+  height: 444px;
+  width: 100%;
+  background: #f3f0e7;
+  font-family: inherit;
+}
+.atlas.picking {
+  cursor: crosshair;
+}
+.locationPicker .atlas,
+.orderMap .atlas {
+  height: 245px;
+}
+.mapFrame .refit {
+  position: absolute;
+  z-index: 900;
+  top: 84px;
+  left: 10px;
+  background: white;
+  color: #524d46;
+  border-radius: 9px;
+  width: 34px;
+  height: 34px;
+  box-shadow: 0 1px 6px #65492f30;
+}
+.mapFrame .leaflet-control-zoom {
+  border: 0;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 1px 6px #65492f30;
+}
+.mapFrame .leaflet-control-zoom a {
+  color: #524d46;
+  width: 34px;
+  height: 32px;
+  line-height: 32px;
+  font-size: 19px;
+}
+.mapFrame .leaflet-control-attribution {
+  font-size: 10px;
+  color: #504c47;
+  background: #fffffff0;
+  padding: 2px 6px;
+  border-radius: 6px 0 0;
+}
+.mapFrame .leaflet-control-attribution a {
+  color: #3e605d;
+}
+.mapFrame .leaflet-control-scale-line {
+  font-size: 10px;
+}
+.mapFrame .leaflet-overlay-pane svg {
+  stroke: none;
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.geo-urban {
+  fill: #e9e5db;
+}
+.geo-green {
+  fill: #cbe2be;
+}
+.geo-water {
+  fill: #acd7e6;
+}
+.geo-river {
+  stroke: #9acbdf;
+  stroke-width: 2;
+}
+.geo-rail {
+  stroke: #bdb2a7;
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+.geo-street {
+  stroke: #fff;
+  stroke-width: 1.65;
+}
+.geo-main {
+  stroke: #ecd098;
+  stroke-width: 4;
+}
+.geo-mainCore {
+  stroke: #fff5cb;
+  stroke-width: 2.4;
+}
+.areaName span {
+  display: block;
+  width: max-content;
+  transform: translate(-50%, -50%);
+  color: #716a5e;
+  font-weight: 650;
+  font-size: 11px;
+  text-shadow:
+    -1px 1px #fff,
+    1px -1px #fff,
+    1px 1px #fff,
+    -1px -1px #fff;
+  pointer-events: none;
+}
+.atlas .geoPin {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e75517;
+  color: white;
+  border: 2px solid white;
+  font-weight: 800;
+  font-size: 13px;
+  box-shadow: 0 2px 5px #68300d47;
+}
+.atlas .geoPin.active,
+.atlas .geoPin:focus-visible,
+.atlas .geoPin:hover {
+  background: #38281f;
+  outline: 4px solid #ed753850;
+}
+.atlas .geoPin.geoHome {
+  background: #174f91;
+  outline: 6px solid #3874bd33;
+  pointer-events: none;
+}
+.atlas .geoPin.geoHome:after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: white;
+}
+.geoLegend,
+.pickActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 9px 2px;
+  color: #665c52;
+  font-size: 12px;
+  font-weight: 600;
+}
+.geoLegend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.geoLegend i {
+  height: 9px;
+  width: 9px;
+  background: #174f91;
+  border-radius: 50%;
+}
+.pickActions {
+  padding: 4px 0;
+}
+.areaSearch {
+  position: relative;
+  margin: 10px 0;
+}
+.areaOptions {
+  position: absolute;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px #48301b24;
+  background: white;
+  overflow: hidden;
+  z-index: 1;
+}
+.areaOptions button,
+.areaOptions small {
+  padding: 11px 12px;
+  width: 100%;
+  justify-content: flex-start;
+  font-size: 13px;
+}
+.areaOptions button:hover,
+.areaOptions button:focus-visible {
+  background: #fff0df;
+}
+.mapNotice {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 20px;
+  position: absolute;
+  inset: 0;
+  z-index: 905;
+  background: #f3f0e7;
+  font-size: 14px;
+}
+@media (max-width: 820px) {
+  .atlas {
+    height: clamp(295px, 40dvh, 420px);
+  }
+  .mapFrame .leaflet-control-scale {
+    margin-bottom: 20px;
+  }
+}
+
+.atlas .geoPin.cluster {
+  background: #6f4028;
+  box-shadow:
+    0 0 0 4px #e5884859,
+    0 2px 6px #39200730;
+}
+.atlas .geoPin.courier {
+  background: #187647;
+  z-index: 5000 !important;
+  outline: 5px solid #16845a24;
+  transition: transform 0.6s linear;
+}
+.atlas .geoPin.courier:before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  background: #fff;
+  transform: rotate(var(--heading, 0deg));
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 28% 50%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas .geoPin.courier {
+    transition: none;
+  }
+}

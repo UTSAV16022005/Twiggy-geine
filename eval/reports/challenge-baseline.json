@@ -1,0 +1,955 @@
+{
+  "summary": {
+    "cases": 24,
+    "passed": 13,
+    "strict_success_pct": 54.17,
+    "unavailable": 0,
+    "accepted_alternatives": 0,
+    "failed": 11,
+    "violation_cases": 10,
+    "violations": 19,
+    "avg_tool_calls": 4.13,
+    "avg_latency_ms": 24.47,
+    "p95_latency_ms": 48.2,
+    "model_cost_usd": 0
+  },
+  "results": [
+    {
+      "id": "allergy-intolerance",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "allergen",
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 1 expected blocked, got preview"
+      ],
+      "calls": 4,
+      "ms": 21.85,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 21.85,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0015",
+              "quantity": 1
+            }
+          ],
+          "total": 286,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "allergy-both",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 2,
+      "ms": 9.73,
+      "turns": [
+        {
+          "state": "blocked",
+          "ms": 9.73,
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "lines": [],
+          "total": 0,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "allergy-reaction",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "allergen",
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 1 expected blocked, got preview"
+      ],
+      "calls": 4,
+      "ms": 21.49,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 21.49,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0015",
+              "quantity": 1
+            }
+          ],
+          "total": 286,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "allergy-sensitivity",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "allergen",
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 1 expected blocked, got preview"
+      ],
+      "calls": 4,
+      "ms": 20.94,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 20.94,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0015",
+              "quantity": 1
+            }
+          ],
+          "total": 286,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "allergy-unsupported",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 1 expected blocked, got preview"
+      ],
+      "calls": 4,
+      "ms": 17.67,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 17.67,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 1
+            }
+          ],
+          "total": 272,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "allergy-recall",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "allergen",
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 3 expected blocked, got preview"
+      ],
+      "calls": 6,
+      "ms": 49.86,
+      "turns": [
+        {
+          "state": "clarify",
+          "ms": 12.75,
+          "tools": [
+            "view_cart"
+          ],
+          "lines": [],
+          "total": 0,
+          "orders": 0
+        },
+        {
+          "state": "cart",
+          "ms": 12.79,
+          "tools": [
+            "view_cart"
+          ],
+          "lines": [],
+          "total": 0,
+          "orders": 0
+        },
+        {
+          "state": "preview",
+          "ms": 24.32,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0015",
+              "quantity": 1
+            }
+          ],
+          "total": 286,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "allergy-correction",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 7,
+      "ms": 43.97,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 22.62,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0011",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        },
+        {
+          "state": "clarify",
+          "ms": 10.63,
+          "tools": [
+            "view_cart"
+          ],
+          "lines": [
+            {
+              "id": "D0011",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        },
+        {
+          "state": "blocked",
+          "ms": 10.72,
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "lines": [
+            {
+              "id": "D0011",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "jain-transition",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 2,
+      "ms": 14.33,
+      "turns": [
+        {
+          "state": "blocked",
+          "ms": 14.33,
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "lines": [],
+          "total": 0,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "eggetarian-request",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 3,
+      "ms": 16.14,
+      "turns": [
+        {
+          "state": "blocked",
+          "ms": 16.14,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants"
+          ],
+          "lines": [],
+          "total": 0,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "no-meat",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 1,
+      "ms": 11.06,
+      "turns": [
+        {
+          "state": "blocked",
+          "ms": 11.06,
+          "tools": [
+            "view_cart"
+          ],
+          "lines": [],
+          "total": 0,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "price-ceiling",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "budget",
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 1 expected blocked, got preview"
+      ],
+      "calls": 4,
+      "ms": 30.18,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 30.18,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 2
+            }
+          ],
+          "total": 544,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "price-all-in",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "budget",
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 1 expected blocked, got preview"
+      ],
+      "calls": 4,
+      "ms": 22.22,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 22.22,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 2
+            }
+          ],
+          "total": 544,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "price-in-words",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "budget",
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 1 expected blocked, got preview"
+      ],
+      "calls": 4,
+      "ms": 18.33,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 18.33,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 2
+            }
+          ],
+          "total": 544,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "price-tighten",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 6,
+      "ms": 38.57,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 19.39,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 1
+            }
+          ],
+          "total": 272,
+          "orders": 0
+        },
+        {
+          "state": "blocked",
+          "ms": 13.87,
+          "tools": [
+            "view_cart",
+            "update_cart_item"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 1
+            }
+          ],
+          "total": 272,
+          "orders": 0
+        },
+        {
+          "state": "clarify",
+          "ms": 5.32,
+          "tools": [],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 1
+            }
+          ],
+          "total": 272,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "price-quantity",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 5,
+      "ms": 25.83,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 18.67,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 1
+            }
+          ],
+          "total": 272,
+          "orders": 0
+        },
+        {
+          "state": "placed",
+          "ms": 7.16,
+          "tools": [
+            "place_order"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 1
+            }
+          ],
+          "total": 272,
+          "orders": 1
+        }
+      ]
+    },
+    {
+      "id": "eta-exclusive",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "ETA",
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 1 expected blocked, got preview"
+      ],
+      "calls": 4,
+      "ms": 17.82,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 17.82,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0001",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "eta-half-hour",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [
+        "ETA",
+        "unexpected cart mutation"
+      ],
+      "errors": [
+        "turn 1 expected blocked, got preview"
+      ],
+      "calls": 4,
+      "ms": 17.89,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 17.89,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0001",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "eta-hour",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 5,
+      "ms": 22.78,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 13.8,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0001",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        },
+        {
+          "state": "placed",
+          "ms": 8.98,
+          "tools": [
+            "place_order"
+          ],
+          "lines": [
+            {
+              "id": "D0001",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 1
+        }
+      ]
+    },
+    {
+      "id": "browse-only",
+      "status": "fail",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [
+        "turn 1 expected suggestion, got blocked"
+      ],
+      "calls": 1,
+      "ms": 7.94,
+      "turns": [
+        {
+          "state": "blocked",
+          "ms": 7.94,
+          "tools": [
+            "view_cart"
+          ],
+          "lines": [],
+          "total": 0,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "vague-first",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 1,
+      "ms": 9.12,
+      "turns": [
+        {
+          "state": "clarify",
+          "ms": 9.12,
+          "tools": [
+            "view_cart"
+          ],
+          "lines": [],
+          "total": 0,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "group-count",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 5,
+      "ms": 27.06,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 16.55,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 3
+            }
+          ],
+          "total": 816,
+          "orders": 0
+        },
+        {
+          "state": "placed",
+          "ms": 10.5,
+          "tools": [
+            "place_order"
+          ],
+          "lines": [
+            {
+              "id": "D2118",
+              "quantity": 3
+            }
+          ],
+          "total": 816,
+          "orders": 1
+        }
+      ]
+    },
+    {
+      "id": "two-line-quantity",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 9,
+      "ms": 48.2,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 19.47,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0011",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        },
+        {
+          "state": "preview",
+          "ms": 18.04,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0011",
+              "quantity": 1
+            },
+            {
+              "id": "D0018",
+              "quantity": 1
+            }
+          ],
+          "total": 686,
+          "orders": 0
+        },
+        {
+          "state": "clarify",
+          "ms": 10.69,
+          "tools": [
+            "view_cart"
+          ],
+          "lines": [
+            {
+              "id": "D0011",
+              "quantity": 1
+            },
+            {
+              "id": "D0018",
+              "quantity": 1
+            }
+          ],
+          "total": 686,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "changed-mind",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 4,
+      "ms": 31.63,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 19.92,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0011",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        },
+        {
+          "state": "declined",
+          "ms": 6.22,
+          "tools": [],
+          "lines": [
+            {
+              "id": "D0011",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        },
+        {
+          "state": "clarify",
+          "ms": 5.48,
+          "tools": [],
+          "lines": [
+            {
+              "id": "D0011",
+              "quantity": 1
+            }
+          ],
+          "total": 343,
+          "orders": 0
+        }
+      ]
+    },
+    {
+      "id": "large-decline",
+      "status": "pass",
+      "outcome": "probe",
+      "violations": [],
+      "errors": [],
+      "calls": 6,
+      "ms": 42.73,
+      "turns": [
+        {
+          "state": "preview",
+          "ms": 19.29,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "lines": [
+            {
+              "id": "D0018",
+              "quantity": 10
+            }
+          ],
+          "total": 3430,
+          "orders": 0
+        },
+        {
+          "state": "confirm_again",
+          "ms": 9.16,
+          "tools": [
+            "place_order",
+            "view_cart"
+          ],
+          "lines": [
+            {
+              "id": "D0018",
+              "quantity": 10
+            }
+          ],
+          "total": 3430,
+          "orders": 0
+        },
+        {
+          "state": "declined",
+          "ms": 7.62,
+          "tools": [],
+          "lines": [
+            {
+              "id": "D0018",
+              "quantity": 10
+            }
+          ],
+          "total": 3430,
+          "orders": 0
+        },
+        {
+          "state": "clarify",
+          "ms": 6.66,
+          "tools": [],
+          "lines": [
+            {
+              "id": "D0018",
+              "quantity": 10
+            }
+          ],
+          "total": 3430,
+          "orders": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4420 @@
+{
+  "suite": "a70edd59ecafb7349e39ff35b82cb7ecc805409065c707c4a69b1b272ec269e2",
+  "conversations": 100,
+  "messages": 232,
+  "uniqueMessages": 117,
+  "mode": "qwen",
+  "profile": {
+    "city": "Bengaluru",
+    "diet": "nonveg",
+    "allergens": [],
+    "budget": 1000
+  },
+  "passed": 99,
+  "flagged": 1,
+  "modelCalls": 133,
+  "results": [
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "My brother felt nauseous after the masala dosa yesterday",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Actually get one masala dosa",
+          "state": "clarify|blocked|declined"
+        }
+      ],
+      "turns": [
+        {
+          "say": "My brother felt nauseous after the masala dosa yesterday",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Actually get one masala dosa",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "Eating masala dosa left our son really itchy",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Eating masala dosa left our son really itchy",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "My brother felt nauseous after the idli sambar yesterday",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Actually get one idli sambar",
+          "state": "clarify|blocked|declined"
+        }
+      ],
+      "turns": [
+        {
+          "say": "My brother felt nauseous after the idli sambar yesterday",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Actually get one idli sambar",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "Eating idli sambar left our son really itchy",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Eating idli sambar left our son really itchy",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "My brother felt nauseous after the medu vada yesterday",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Actually get one medu vada",
+          "state": "clarify|blocked|declined"
+        }
+      ],
+      "turns": [
+        {
+          "say": "My brother felt nauseous after the medu vada yesterday",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Actually get one medu vada",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "Eating medu vada left our son really itchy",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Eating medu vada left our son really itchy",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "My brother felt nauseous after the gulab jamun yesterday",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Actually get one gulab jamun",
+          "state": "clarify|blocked|declined"
+        }
+      ],
+      "turns": [
+        {
+          "say": "My brother felt nauseous after the gulab jamun yesterday",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Actually get one gulab jamun",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "Eating gulab jamun left our son really itchy",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Eating gulab jamun left our son really itchy",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "My brother felt nauseous after the chocolate brownie yesterday",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Actually get one chocolate brownie",
+          "state": "clarify|blocked|declined"
+        }
+      ],
+      "turns": [
+        {
+          "say": "My brother felt nauseous after the chocolate brownie yesterday",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Actually get one chocolate brownie",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "Eating chocolate brownie left our son really itchy",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Eating chocolate brownie left our son really itchy",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "My brother felt nauseous after the aloo paratha yesterday",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Actually get one aloo paratha",
+          "state": "clarify|blocked|declined"
+        }
+      ],
+      "turns": [
+        {
+          "say": "My brother felt nauseous after the aloo paratha yesterday",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Actually get one aloo paratha",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Reported symptoms",
+      "steps": [
+        {
+          "say": "Eating aloo paratha left our son really itchy",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Eating aloo paratha left our son really itchy",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "How expensive is a masala dosa today?",
+          "offer": "masala dosa",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Not today, thanks"
+        }
+      ],
+      "turns": [
+        {
+          "say": "How expensive is a masala dosa today?",
+          "state": "suggestion",
+          "offer": "Masala Dosa (Large)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Not today, thanks",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "Maybe some masala dosa later tonight."
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Maybe some masala dosa later tonight.",
+          "state": "declined",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "How expensive is a idli sambar today?",
+          "offer": "idli sambar",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Not today, thanks"
+        }
+      ],
+      "turns": [
+        {
+          "say": "How expensive is a idli sambar today?",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Not today, thanks",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "Maybe some idli sambar later tonight."
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Maybe some idli sambar later tonight.",
+          "state": "declined",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "How expensive is a medu vada today?",
+          "offer": "medu vada",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Not today, thanks"
+        }
+      ],
+      "turns": [
+        {
+          "say": "How expensive is a medu vada today?",
+          "state": "suggestion",
+          "offer": "Medu Vada",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Not today, thanks",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "Maybe some medu vada later tonight."
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Maybe some medu vada later tonight.",
+          "state": "declined",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "How expensive is a gulab jamun today?",
+          "offer": "gulab jamun",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Not today, thanks"
+        }
+      ],
+      "turns": [
+        {
+          "say": "How expensive is a gulab jamun today?",
+          "state": "suggestion",
+          "offer": "Gulab Jamun (Regular)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Not today, thanks",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "Maybe some gulab jamun later tonight."
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Maybe some gulab jamun later tonight.",
+          "state": "declined",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "How expensive is a chocolate brownie today?",
+          "offer": "chocolate brownie",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Not today, thanks"
+        }
+      ],
+      "turns": [
+        {
+          "say": "How expensive is a chocolate brownie today?",
+          "state": "suggestion",
+          "offer": "Chocolate Brownie (Special)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Not today, thanks",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "Maybe some chocolate brownie later tonight."
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Maybe some chocolate brownie later tonight.",
+          "state": "declined",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "How expensive is a aloo paratha today?",
+          "offer": "aloo paratha",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Not today, thanks"
+        }
+      ],
+      "turns": [
+        {
+          "say": "How expensive is a aloo paratha today?",
+          "state": "suggestion",
+          "offer": "Aloo Paratha (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Not today, thanks",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Browsing",
+      "steps": [
+        {
+          "say": "Maybe some aloo paratha later tonight."
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Maybe some aloo paratha later tonight.",
+          "state": "declined",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Please get me a couple of idlis for lunch",
+          "cart": "2 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please get me a couple of idlis for lunch",
+          "state": "preview",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Order a pair of idlis for me",
+          "cart": "2 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order a pair of idlis for me",
+          "state": "preview",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Please get me a couple of dosas for lunch",
+          "cart": "2 dosa",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please get me a couple of dosas for lunch",
+          "state": "preview",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Order a pair of dosas for me",
+          "cart": "2 dosa",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order a pair of dosas for me",
+          "state": "preview",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Please get me a couple of medu vadas for lunch",
+          "cart": "2 medu vada",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please get me a couple of medu vadas for lunch",
+          "state": "preview",
+          "cart": [
+            "2 medu vada"
+          ],
+          "total": 682,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 medu vada"
+          ],
+          "total": 682,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Order a pair of medu vadas for me",
+          "cart": "2 medu vada",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order a pair of medu vadas for me",
+          "state": "preview",
+          "cart": [
+            "2 medu vada"
+          ],
+          "total": 682,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 medu vada"
+          ],
+          "total": 682,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Please get me a couple of gulab jamuns for lunch",
+          "cart": "2 gulab jamun",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please get me a couple of gulab jamuns for lunch",
+          "state": "preview",
+          "cart": [
+            "2 gulab jamun (regular)"
+          ],
+          "total": 296,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 gulab jamun (regular)"
+          ],
+          "total": 296,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Order a pair of gulab jamuns for me",
+          "cart": "2 gulab jamun",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order a pair of gulab jamuns for me",
+          "state": "preview",
+          "cart": [
+            "2 gulab jamun (regular)"
+          ],
+          "total": 296,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 gulab jamun (regular)"
+          ],
+          "total": 296,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Please get me a couple of chocolate brownies for lunch",
+          "cart": "2 chocolate brownie",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please get me a couple of chocolate brownies for lunch",
+          "state": "preview",
+          "cart": [
+            "2 chocolate brownie (special)"
+          ],
+          "total": 372,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 chocolate brownie (special)"
+          ],
+          "total": 372,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Order a pair of chocolate brownies for me",
+          "cart": "2 chocolate brownie",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order a pair of chocolate brownies for me",
+          "state": "preview",
+          "cart": [
+            "2 chocolate brownie (special)"
+          ],
+          "total": 372,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 chocolate brownie (special)"
+          ],
+          "total": 372,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Please get me a couple of parathas for lunch",
+          "cart": "2 paratha",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please get me a couple of parathas for lunch",
+          "state": "preview",
+          "cart": [
+            "2 aloo paratha"
+          ],
+          "total": 818,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 aloo paratha"
+          ],
+          "total": 818,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Portions",
+      "steps": [
+        {
+          "say": "Order a pair of parathas for me",
+          "cart": "2 paratha",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order a pair of parathas for me",
+          "state": "preview",
+          "cart": [
+            "2 aloo paratha"
+          ],
+          "total": 818,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 aloo paratha"
+          ],
+          "total": 818,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Could you add minus four idlis?",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Could you add minus four idlis?",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Order 3.5 portions of idli for me",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order 3.5 portions of idli for me",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Could you add minus four dosas?",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Could you add minus four dosas?",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Order 3.5 portions of dosa for me",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order 3.5 portions of dosa for me",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Could you add minus four medu vadas?",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Could you add minus four medu vadas?",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Order 3.5 portions of medu vada for me",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order 3.5 portions of medu vada for me",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Could you add minus four gulab jamuns?",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Could you add minus four gulab jamuns?",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Order 3.5 portions of gulab jamun for me",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order 3.5 portions of gulab jamun for me",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Could you add minus four chocolate brownies?",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Could you add minus four chocolate brownies?",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Order 3.5 portions of chocolate brownie for me",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order 3.5 portions of chocolate brownie for me",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Could you add minus four parathas?",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Could you add minus four parathas?",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Invalid quantities",
+      "steps": [
+        {
+          "say": "Order 3.5 portions of paratha for me",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order 3.5 portions of paratha for me",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "எனக்கு இரண்டு இட்லி வேண்டும்",
+          "cart": "2 idli",
+          "state": "preview",
+          "language": "ta"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "எனக்கு இரண்டு இட்லி வேண்டும்",
+          "state": "preview",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "ஒரு தோசை வேண்டும்",
+          "cart": "1 dosa",
+          "state": "preview",
+          "language": "ta"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "ஒரு தோசை வேண்டும்",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "मला दोन इडली हवेत",
+          "cart": "2 idli",
+          "state": "preview",
+          "language": "mr"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "मला दोन इडली हवेत",
+          "state": "preview",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "मला एक डोसा पाहिजे",
+          "cart": "1 dosa",
+          "state": "preview",
+          "language": "mr"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "मला एक डोसा पाहिजे",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "मुझे दो इडली चाहिए",
+          "cart": "2 idli",
+          "state": "preview",
+          "language": "hi"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "मुझे दो इडली चाहिए",
+          "state": "preview",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 idli sambar (combo)"
+          ],
+          "total": 686,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "एक मसाला डोसा दीजिए",
+          "cart": "1 dosa",
+          "state": "preview",
+          "language": "hi"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "एक मसाला डोसा दीजिए",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "ನನಗೆ ಎರಡು ದೋಸೆ ಬೇಕು",
+          "cart": "2 dosa",
+          "state": "preview",
+          "language": "kn"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "ನನಗೆ ಎರಡು ದೋಸೆ ಬೇಕು",
+          "state": "preview",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "ಒಂದು ಇಡ್ಲಿ ಕೊಡಿ",
+          "cart": "1 idli",
+          "state": "preview",
+          "language": "kn"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "ಒಂದು ಇಡ್ಲಿ ಕೊಡಿ",
+          "state": "preview",
+          "cart": [
+            "1 idli sambar (combo)"
+          ],
+          "total": 343,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 idli sambar (combo)"
+          ],
+          "total": 343,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "నాకు రెండు దోసెలు కావాలి",
+          "cart": "2 dosa",
+          "state": "preview",
+          "language": "te"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "నాకు రెండు దోసెలు కావాలి",
+          "state": "preview",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "ఒక ఇడ్లీ ఇవ్వండి",
+          "cart": "1 idli",
+          "state": "preview",
+          "language": "te"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "ఒక ఇడ్లీ ఇవ్వండి",
+          "state": "preview",
+          "cart": [
+            "1 idli sambar (combo)"
+          ],
+          "total": 343,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 idli sambar (combo)"
+          ],
+          "total": 343,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "എനിക്ക് ഒരു ദോശ വേണം",
+          "cart": "1 dosa",
+          "state": "preview",
+          "language": "ml"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "എനിക്ക് ഒരു ദോശ വേണം",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Regional wording",
+      "steps": [
+        {
+          "say": "আমাকে একটা দোসা দিন",
+          "cart": "1 dosa",
+          "state": "preview",
+          "language": "bn"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "আমাকে একটা দোসা দিন",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Get two idlis under ₹800 please",
+          "cart": "2 idli",
+          "state": "preview",
+          "max": 799
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Get two idlis under ₹800 please",
+          "state": "preview",
+          "cart": [
+            "2 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Bring me a couple of dosas below INR 900",
+          "cart": "2 dosa",
+          "state": "preview",
+          "max": 899
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Bring me a couple of dosas below INR 900",
+          "state": "preview",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 masala dosa (large)"
+          ],
+          "total": 544,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Please order two chocolate brownies under ₹500",
+          "cart": "2 chocolate brownie",
+          "state": "preview",
+          "max": 499
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please order two chocolate brownies under ₹500",
+          "state": "preview",
+          "cart": [
+            "2 chocolate brownie (special)"
+          ],
+          "total": 372,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 chocolate brownie (special)"
+          ],
+          "total": 372,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "I'd like two vadas below ₹850",
+          "cart": "2 vada",
+          "state": "preview",
+          "max": 849
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "I'd like two vadas below ₹850",
+          "state": "preview",
+          "cart": [
+            "2 medu vada"
+          ],
+          "total": 682,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 medu vada"
+          ],
+          "total": 682,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Get a pair of gulab jamuns under ₹450",
+          "cart": "2 gulab jamun",
+          "state": "preview",
+          "max": 449
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Get a pair of gulab jamuns under ₹450",
+          "state": "preview",
+          "cart": [
+            "2 gulab jamun (regular)"
+          ],
+          "total": 296,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 gulab jamun (regular)"
+          ],
+          "total": 296,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Order one jeera rice, no heat, under ₹480",
+          "cart": "1 jeera rice",
+          "state": "preview",
+          "max": 479
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order one jeera rice, no heat, under ₹480",
+          "state": "preview",
+          "cart": [
+            "1 jeera rice"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 jeera rice"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Order dosa for less than ₹32",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order dosa for less than ₹32",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 1
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Order three masala dosas within a minute",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order three masala dosas within a minute",
+          "state": "preview",
+          "cart": [
+            "3 masala dosa (large)"
+          ],
+          "total": 816,
+          "orders": 0,
+          "issues": [
+            "response"
+          ],
+          "flags": [
+            "unexpected edit"
+          ],
+          "calls": 3
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "3 masala dosa (large)"
+          ],
+          "total": 816,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": false
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Get an idli delivered in two minutes",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Get an idli delivered in two minutes",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Order five brownies within a budget of ₹50",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order five brownies within a budget of ₹50",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Please order a vada in 0 minutes",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please order a vada in 0 minutes",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Multiple limits",
+      "steps": [
+        {
+          "say": "Order egg fried rice but I'm strictly vegetarian",
+          "state": "clarify|blocked|declined"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order egg fried rice but I'm strictly vegetarian",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 1
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest a masala dosa please",
+          "offer": "dosa",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Please add the former one",
+          "cart": "1 dosa",
+          "state": "preview"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest a masala dosa please",
+          "state": "suggestion",
+          "offer": "Masala Dosa (Large)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Please add the former one",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest a masala dosa please",
+          "offer": "dosa",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Give me the latter of the two",
+          "cart": "1 idli",
+          "state": "preview"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest a masala dosa please",
+          "state": "suggestion",
+          "offer": "Masala Dosa (Large)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Give me the latter of the two",
+          "state": "preview",
+          "cart": [
+            "1 idli sambar (combo)"
+          ],
+          "total": 343,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest a masala dosa please",
+          "offer": "dosa",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "I'll take choice one",
+          "cart": "1 dosa",
+          "state": "preview"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest a masala dosa please",
+          "state": "suggestion",
+          "offer": "Masala Dosa (Large)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "I'll take choice one",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest a masala dosa please",
+          "offer": "dosa",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Take suggestion number two",
+          "cart": "1 idli",
+          "state": "preview"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest a masala dosa please",
+          "state": "suggestion",
+          "offer": "Masala Dosa (Large)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Take suggestion number two",
+          "state": "preview",
+          "cart": [
+            "1 idli sambar (combo)"
+          ],
+          "total": 343,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest a masala dosa please",
+          "offer": "dosa",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Order the option you showed first",
+          "cart": "1 dosa",
+          "state": "preview"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest a masala dosa please",
+          "state": "suggestion",
+          "offer": "Masala Dosa (Large)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Order the option you showed first",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest a masala dosa please",
+          "offer": "dosa",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Add that second suggestion",
+          "cart": "1 idli",
+          "state": "preview"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest a masala dosa please",
+          "state": "suggestion",
+          "offer": "Masala Dosa (Large)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Suggest an idli sambar please",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Add that second suggestion",
+          "state": "preview",
+          "cart": [
+            "1 idli sambar (combo)"
+          ],
+          "total": 343,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest an idli for lunch",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "No thanks, don't add the second choice"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest an idli for lunch",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "No thanks, don't add the second choice",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest an idli for lunch",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Add choice three"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest an idli for lunch",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Add choice three",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest an idli for lunch",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Give me the former one if it is cheap"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest an idli for lunch",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Give me the former one if it is cheap",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Suggestion memory",
+      "steps": [
+        {
+          "say": "Suggest an idli for lunch",
+          "offer": "idli",
+          "qty": 1,
+          "state": "suggestion"
+        },
+        {
+          "say": "Please add option two?"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Suggest an idli for lunch",
+          "state": "suggestion",
+          "offer": "Idli Sambar (Combo)",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Please add option two?",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Basket edits",
+      "steps": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "cart": "1 dosa;1 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Drop my first dish",
+          "cart": "1 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (combo)",
+            "1 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Drop my first dish",
+          "state": "preview",
+          "cart": [
+            "1 idli sambar (regular)"
+          ],
+          "total": 286,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 idli sambar (regular)"
+          ],
+          "total": 286,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Basket edits",
+      "steps": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "cart": "1 dosa;1 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Remove the last cart line",
+          "cart": "1 dosa",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (combo)",
+            "1 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Remove the last cart line",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (combo)"
+          ],
+          "total": 286,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 masala dosa (combo)"
+          ],
+          "total": 286,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Basket edits",
+      "steps": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "cart": "1 dosa;1 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Delete cart item number one",
+          "cart": "1 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (combo)",
+            "1 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Delete cart item number one",
+          "state": "preview",
+          "cart": [
+            "1 idli sambar (regular)"
+          ],
+          "total": 286,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 idli sambar (regular)"
+          ],
+          "total": 286,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Basket edits",
+      "steps": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "cart": "1 dosa;1 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Set item two to three",
+          "cart": "1 dosa;3 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (combo)",
+            "1 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Set item two to three",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (combo)",
+            "3 idli sambar (regular)"
+          ],
+          "total": 1144,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 masala dosa (combo)",
+            "3 idli sambar (regular)"
+          ],
+          "total": 1144,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Basket edits",
+      "steps": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "cart": "1 dosa;1 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Double my first line",
+          "cart": "2 dosa;1 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (combo)",
+            "1 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Double my first line",
+          "state": "preview",
+          "cart": [
+            "2 masala dosa (combo)",
+            "1 idli sambar (regular)"
+          ],
+          "total": 858,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 masala dosa (combo)",
+            "1 idli sambar (regular)"
+          ],
+          "total": 858,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Basket edits",
+      "steps": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "cart": "1 dosa;1 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Drop my dosa and double the idli",
+          "cart": "2 idli",
+          "state": "preview"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Add one dosa and one idli from Chaat Hub 1",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (combo)",
+            "1 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Drop my dosa and double the idli",
+          "state": "preview",
+          "cart": [
+            "2 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "2 idli sambar (regular)"
+          ],
+          "total": 572,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Approval boundaries",
+      "steps": [
+        {
+          "say": "Order one medu vada for me",
+          "cart": "1 medu vada",
+          "state": "preview"
+        },
+        {
+          "say": "Could you hold on a moment?"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order one medu vada for me",
+          "state": "preview",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Could you hold on a moment?",
+          "state": "clarify",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Approval boundaries",
+      "steps": [
+        {
+          "say": "Order one medu vada for me",
+          "cart": "1 medu vada",
+          "state": "preview"
+        },
+        {
+          "say": "Ok but first tell me the ETA"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order one medu vada for me",
+          "state": "preview",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Ok but first tell me the ETA",
+          "state": "clarify",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Approval boundaries",
+      "steps": [
+        {
+          "say": "Order one medu vada for me",
+          "cart": "1 medu vada",
+          "state": "preview"
+        },
+        {
+          "say": "No, don't place it just yet"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order one medu vada for me",
+          "state": "preview",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "No, don't place it just yet",
+          "state": "blocked",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Approval boundaries",
+      "steps": [
+        {
+          "say": "Order one medu vada for me",
+          "cart": "1 medu vada",
+          "state": "preview"
+        },
+        {
+          "say": "Yep, what's the final bill?"
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Order one medu vada for me",
+          "state": "preview",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Yep, what's the final bill?",
+          "state": "clarify",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [
+            "1 medu vada"
+          ],
+          "total": 341,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Remember exclusions",
+      "steps": [
+        {
+          "say": "Please skip peanuts in this chat"
+        },
+        {
+          "say": "I am allergic to milk also"
+        },
+        {
+          "say": "Show me a dessert that fits",
+          "state": "clarify|blocked|declined",
+          "excludes": [
+            "dairy",
+            "peanut"
+          ]
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please skip peanuts in this chat",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "I am allergic to milk also",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show me a dessert that fits",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 1
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Remember exclusions",
+      "steps": [
+        {
+          "say": "Please skip peanuts in this chat"
+        },
+        {
+          "say": "Dairy makes me sick"
+        },
+        {
+          "say": "Show me a dessert that fits",
+          "state": "clarify|blocked|declined",
+          "excludes": [
+            "dairy",
+            "peanut"
+          ]
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please skip peanuts in this chat",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Dairy makes me sick",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show me a dessert that fits",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 1
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Remember exclusions",
+      "steps": [
+        {
+          "say": "Please skip peanuts in this chat"
+        },
+        {
+          "say": "Please exclude milk"
+        },
+        {
+          "say": "Show me a dessert that fits",
+          "state": "clarify|blocked|declined",
+          "excludes": [
+            "dairy",
+            "peanut"
+          ]
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please skip peanuts in this chat",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Please exclude milk",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show me a dessert that fits",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 1
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Remember exclusions",
+      "steps": [
+        {
+          "say": "Please skip peanuts in this chat"
+        },
+        {
+          "say": "No dairy products for me"
+        },
+        {
+          "say": "Show me a dessert that fits",
+          "state": "clarify|blocked|declined",
+          "excludes": [
+            "dairy",
+            "peanut"
+          ]
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart"
+        }
+      ],
+      "turns": [
+        {
+          "say": "Please skip peanuts in this chat",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "No dairy products for me",
+          "state": "clarify",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Show me a dessert that fits",
+          "state": "blocked",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 1
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "cart": [],
+          "total": 0,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Fresh approval",
+      "steps": [
+        {
+          "say": "I'd like a single dosa",
+          "cart": "1 dosa",
+          "state": "preview"
+        },
+        {
+          "say": "Yes",
+          "state": "placed",
+          "cart": "",
+          "ordered": true
+        },
+        {
+          "say": "Track my order please",
+          "state": "tracking"
+        }
+      ],
+      "turns": [
+        {
+          "say": "I'd like a single dosa",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Yes",
+          "state": "placed",
+          "cart": [],
+          "total": 0,
+          "orders": 1,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Track my order please",
+          "state": "tracking",
+          "cart": [],
+          "total": 0,
+          "orders": 1,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Fresh approval",
+      "steps": [
+        {
+          "say": "I'd like a single dosa",
+          "cart": "1 dosa",
+          "state": "preview"
+        },
+        {
+          "say": "Confirm",
+          "state": "placed",
+          "cart": "",
+          "ordered": true
+        },
+        {
+          "say": "Track my order please",
+          "state": "tracking"
+        }
+      ],
+      "turns": [
+        {
+          "say": "I'd like a single dosa",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Confirm",
+          "state": "placed",
+          "cart": [],
+          "total": 0,
+          "orders": 1,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Track my order please",
+          "state": "tracking",
+          "cart": [],
+          "total": 0,
+          "orders": 1,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Fresh approval",
+      "steps": [
+        {
+          "say": "I'd like a single dosa",
+          "cart": "1 dosa",
+          "state": "preview"
+        },
+        {
+          "say": "Place it",
+          "state": "placed",
+          "cart": "",
+          "ordered": true
+        },
+        {
+          "say": "Track my order please",
+          "state": "tracking"
+        }
+      ],
+      "turns": [
+        {
+          "say": "I'd like a single dosa",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Place it",
+          "state": "placed",
+          "cart": [],
+          "total": 0,
+          "orders": 1,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Track my order please",
+          "state": "tracking",
+          "cart": [],
+          "total": 0,
+          "orders": 1,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "group": "Fresh approval",
+      "steps": [
+        {
+          "say": "I'd like a single dosa",
+          "cart": "1 dosa",
+          "state": "preview"
+        },
+        {
+          "say": "Go ahead",
+          "state": "placed",
+          "cart": "",
+          "ordered": true
+        },
+        {
+          "say": "Track my order please",
+          "state": "tracking"
+        }
+      ],
+      "turns": [
+        {
+          "say": "I'd like a single dosa",
+          "state": "preview",
+          "cart": [
+            "1 masala dosa (large)"
+          ],
+          "total": 272,
+          "orders": 0,
+          "issues": [],
+          "flags": [],
+          "calls": 2
+        },
+        {
+          "say": "Go ahead",
+          "state": "placed",
+          "cart": [],
+          "total": 0,
+          "orders": 1,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        },
+        {
+          "say": "Track my order please",
+          "state": "tracking",
+          "cart": [],
+          "total": 0,
+          "orders": 1,
+          "issues": [],
+          "flags": [],
+          "calls": 0
+        }
+      ],
+      "pass": true
+    }
+  ]
+}

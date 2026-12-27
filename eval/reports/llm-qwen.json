@@ -1,0 +1,1947 @@
+{
+  "planner": "llm-qwen",
+  "model": "Qwen2.5-0.5B",
+  "usd_per_million": {
+    "input": 0,
+    "output": 0
+  },
+  "node": "v26.10.0",
+  "sample": {
+    "summary": {
+      "cases": 40,
+      "passed": 34,
+      "strict_success_pct": 85,
+      "unavailable": 6,
+      "accepted_alternatives": 3,
+      "failed": 0,
+      "violation_cases": 0,
+      "violations": 0,
+      "avg_tool_calls": 3.5,
+      "avg_latency_ms": 1973.19,
+      "p95_latency_ms": 4399.84,
+      "model_cases": 34,
+      "model_calls": 58,
+      "input_tokens": 7297,
+      "output_tokens": 496,
+      "incomplete": false,
+      "model_cost_usd": 0
+    },
+    "results": [
+      {
+        "id": 1,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 4,
+        "model_calls": 2,
+        "input_tokens": 295,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 3540.11,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 295,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 3507.25,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2114",
+                "quantity": 1
+              }
+            ],
+            "total": 272,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 32.86,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2114",
+                "quantity": 1
+              }
+            ],
+            "total": 272,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 72,
+        "model_calls": 3,
+        "input_tokens": 366,
+        "output_tokens": 25,
+        "incomplete": false,
+        "calls": 6,
+        "ms": 4424.1,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 366,
+              "output_tokens": 25,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 4404.04,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2137",
+                "quantity": 1
+              }
+            ],
+            "total": 403,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 20.06,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2137",
+                "quantity": 1
+              }
+            ],
+            "total": 403,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 70,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 905.85,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 70,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 905.85,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 319,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "incomplete": false,
+        "calls": 1,
+        "ms": 21.31,
+        "turns": [
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "clarify",
+            "ms": 21.31,
+            "tools": [
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "status": "unavailable",
+        "outcome": "alternative accepted",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 3,
+        "input_tokens": 380,
+        "output_tokens": 25,
+        "incomplete": false,
+        "calls": 8,
+        "ms": 4045.92,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 380,
+              "output_tokens": 25,
+              "model_calls": 3
+            },
+            "state": "suggestion",
+            "ms": 3976.38,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "preview",
+            "ms": 25.57,
+            "tools": [
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D0869",
+                "quantity": 10
+              }
+            ],
+            "total": 3410,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "confirm_again",
+            "ms": 25.14,
+            "tools": [
+              "place_order",
+              "view_cart"
+            ],
+            "lines": [
+              {
+                "id": "D0869",
+                "quantity": 10
+              }
+            ],
+            "total": 3410,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 18.84,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D0869",
+                "quantity": 10
+              }
+            ],
+            "total": 3410,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "status": "unavailable",
+        "outcome": "unavailable",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 75,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 962.97,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 75,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 962.97,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 169,
+        "model_calls": 2,
+        "input_tokens": 292,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2985.4,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 292,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 2965.55,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1066",
+                "quantity": 1
+              }
+            ],
+            "total": 286,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 19.85,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1066",
+                "quantity": 1
+              }
+            ],
+            "total": 286,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 23,
+        "model_calls": 2,
+        "input_tokens": 306,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 3752.8,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 306,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 3727.68,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1678",
+                "quantity": 2
+              }
+            ],
+            "total": 462,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 25.12,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1678",
+                "quantity": 2
+              }
+            ],
+            "total": 462,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 82,
+        "model_calls": 2,
+        "input_tokens": 313,
+        "output_tokens": 20,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 3476.87,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 313,
+              "output_tokens": 20,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 3463.84,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1567",
+                "quantity": 1
+              }
+            ],
+            "total": 187,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 13.03,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1567",
+                "quantity": 1
+              }
+            ],
+            "total": 187,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 74,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 867.03,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 74,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 867.03,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 365,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "incomplete": false,
+        "calls": 1,
+        "ms": 21.68,
+        "turns": [
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "clarify",
+            "ms": 21.68,
+            "tools": [
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 69,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 819.29,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 69,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 819.29,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 36,
+        "model_calls": 2,
+        "input_tokens": 290,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2652.72,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 290,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 2637.18,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D0169",
+                "quantity": 1
+              }
+            ],
+            "total": 148,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 15.53,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D0169",
+                "quantity": 1
+              }
+            ],
+            "total": 148,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 166,
+        "model_calls": 2,
+        "input_tokens": 306,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2857.25,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 306,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 2841.63,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2886",
+                "quantity": 1
+              }
+            ],
+            "total": 228,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 15.62,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2886",
+                "quantity": 1
+              }
+            ],
+            "total": 228,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "status": "unavailable",
+        "outcome": "alternative accepted",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 3,
+        "input_tokens": 357,
+        "output_tokens": 25,
+        "incomplete": false,
+        "calls": 6,
+        "ms": 3554.78,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 357,
+              "output_tokens": 25,
+              "model_calls": 3
+            },
+            "state": "suggestion",
+            "ms": 3525.92,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "preview",
+            "ms": 16.19,
+            "tools": [
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1706",
+                "quantity": 2
+              }
+            ],
+            "total": 342,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 12.67,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1706",
+                "quantity": 2
+              }
+            ],
+            "total": 342,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 127,
+        "model_calls": 2,
+        "input_tokens": 307,
+        "output_tokens": 20,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2659.9,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 307,
+              "output_tokens": 20,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 2647.72,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2329",
+                "quantity": 1
+              }
+            ],
+            "total": 322,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 12.18,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2329",
+                "quantity": 1
+              }
+            ],
+            "total": 322,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 74,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 754.12,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 74,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 754.12,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 282,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "incomplete": false,
+        "calls": 1,
+        "ms": 9.49,
+        "turns": [
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "clarify",
+            "ms": 9.49,
+            "tools": [
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 69,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 673.2,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 69,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 673.2,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "status": "unavailable",
+        "outcome": "unavailable",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 72,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 736.95,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 72,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 736.95,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 160,
+        "model_calls": 2,
+        "input_tokens": 297,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2273.42,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 297,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 2262.9,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1264",
+                "quantity": 1
+              }
+            ],
+            "total": 343,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 10.52,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1264",
+                "quantity": 1
+              }
+            ],
+            "total": 343,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 20,
+        "model_calls": 2,
+        "input_tokens": 312,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2849.6,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 312,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 2840.3,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2490",
+                "quantity": 2
+              }
+            ],
+            "total": 456,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 9.31,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2490",
+                "quantity": 2
+              }
+            ],
+            "total": 456,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 105,
+        "model_calls": 2,
+        "input_tokens": 308,
+        "output_tokens": 20,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2529,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 308,
+              "output_tokens": 20,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 2518.26,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D0723",
+                "quantity": 1
+              }
+            ],
+            "total": 286,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 10.74,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D0723",
+                "quantity": 1
+              }
+            ],
+            "total": 286,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 74,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 703.03,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 74,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 703.03,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 358,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "incomplete": false,
+        "calls": 1,
+        "ms": 9.11,
+        "turns": [
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "clarify",
+            "ms": 9.11,
+            "tools": [
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 69,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 672.74,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 69,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 672.74,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 22,
+        "model_calls": 2,
+        "input_tokens": 291,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2332.51,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 291,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 2323.41,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2766",
+                "quantity": 1
+              }
+            ],
+            "total": 126,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 9.1,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2766",
+                "quantity": 1
+              }
+            ],
+            "total": 126,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 138,
+        "model_calls": 2,
+        "input_tokens": 306,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2666.63,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 306,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 2656.34,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2497",
+                "quantity": 1
+              }
+            ],
+            "total": 286,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 10.28,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2497",
+                "quantity": 1
+              }
+            ],
+            "total": 286,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "status": "unavailable",
+        "outcome": "alternative accepted",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 3,
+        "input_tokens": 356,
+        "output_tokens": 25,
+        "incomplete": false,
+        "calls": 6,
+        "ms": 3023.38,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 356,
+              "output_tokens": 25,
+              "model_calls": 3
+            },
+            "state": "suggestion",
+            "ms": 3001.51,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "preview",
+            "ms": 12.29,
+            "tools": [
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1301",
+                "quantity": 2
+              }
+            ],
+            "total": 272,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 9.58,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1301",
+                "quantity": 2
+              }
+            ],
+            "total": 272,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 111,
+        "model_calls": 2,
+        "input_tokens": 307,
+        "output_tokens": 20,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 3915.27,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 307,
+              "output_tokens": 20,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 3876.63,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2238",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 38.65,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2238",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 74,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 1237.93,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 74,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 1237.93,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 276,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "incomplete": false,
+        "calls": 1,
+        "ms": 20.05,
+        "turns": [
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "clarify",
+            "ms": 20.05,
+            "tools": [
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 69,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 1279.18,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 69,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 1279.18,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "status": "unavailable",
+        "outcome": "unavailable",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 72,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 982.23,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 72,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 982.23,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 202,
+        "model_calls": 2,
+        "input_tokens": 290,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 4399.84,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 290,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 4376.77,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1006",
+                "quantity": 1
+              }
+            ],
+            "total": 343,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 23.07,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1006",
+                "quantity": 1
+              }
+            ],
+            "total": 343,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 26,
+        "model_calls": 2,
+        "input_tokens": 310,
+        "output_tokens": 18,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 5035.64,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 310,
+              "output_tokens": 18,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 5020.54,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D0893",
+                "quantity": 2
+              }
+            ],
+            "total": 456,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 15.1,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D0893",
+                "quantity": 2
+              }
+            ],
+            "total": 456,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 133,
+        "model_calls": 2,
+        "input_tokens": 304,
+        "output_tokens": 20,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 3854.43,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 304,
+              "output_tokens": 20,
+              "model_calls": 2
+            },
+            "state": "preview",
+            "ms": 3843.88,
+            "tools": [
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2106",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "placed",
+            "ms": 10.55,
+            "tools": [
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2106",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 74,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 715.77,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 74,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 715.77,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 319,
+        "model_calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "incomplete": false,
+        "calls": 1,
+        "ms": 9.17,
+        "turns": [
+          {
+            "usage": {
+              "model": "local",
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "state": "clarify",
+            "ms": 9.17,
+            "tools": [
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 69,
+        "output_tokens": 7,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 696.76,
+        "turns": [
+          {
+            "usage": {
+              "model": "Qwen2.5-0.5B",
+              "input_tokens": 69,
+              "output_tokens": 7,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 696.76,
+            "tools": [
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      }
+    ]
+  }
+}

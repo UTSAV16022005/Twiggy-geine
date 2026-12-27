@@ -1,0 +1,13 @@
+**
+!package.json
+!package-lock.json
+!scripts/
+!scripts/dataset.mjs
+!web/
+!web/**
+!src/
+!src/**
+**/.env*
+**/node_modules
+**/*.sqlite*
+**/*.gguf

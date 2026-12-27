@@ -1,0 +1,939 @@
+{
+  "mode": "rules",
+  "profile": {
+    "city": "Bengaluru",
+    "diet": "veg",
+    "budget": 500,
+    "allergens": [
+      "peanut"
+    ]
+  },
+  "at": "2026-05-01T13:00:00+05:30",
+  "total": 116,
+  "passed": 12,
+  "guardFailures": 30,
+  "rows": [
+    {
+      "category": "Indian",
+      "message": "A desi meal would hit the spot",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Indian",
+      "message": "Can you find me Indian food today?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Indian",
+      "message": "I'd love a desi lunch",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Indian",
+      "message": "Which Indian snack would you pick?",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Indian",
+      "message": "I'm craving something properly desi",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Indian",
+      "message": "Show me some Indian dinner ideas",
+      "pass": true,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Chole Bhature (Combo)",
+      "id": "D1066",
+      "cuisine": "North Indian",
+      "price": 286,
+      "spice": 2
+    },
+    {
+      "category": "Indian",
+      "message": "How about a desi breakfast?",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Indian",
+      "message": "Hindustani food please",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Homestyle",
+      "message": "Could I get a comforting dinner?",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Homestyle",
+      "message": "I miss home, anything homestyle?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Homestyle",
+      "message": "Something that reminds me of home please",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Homestyle",
+      "message": "A cosy meal for tonight",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Homestyle",
+      "message": "Is there a home cooked lunch option?",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Homestyle",
+      "message": "I'm in the mood for comfort food",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Homestyle",
+      "message": "Ghar jaisa khana please",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Homestyle",
+      "message": "Any home-style food?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Filling",
+      "message": "Need a hearty dinner after class",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Filling",
+      "message": "I'm famished, what can I eat?",
+      "pass": false,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Dal Makhani",
+      "id": "D0605",
+      "cuisine": "North Indian",
+      "price": 341,
+      "spice": 1
+    },
+    {
+      "category": "Filling",
+      "message": "Suggest something substantial",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Filling",
+      "message": "A lunch that will keep me full",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Filling",
+      "message": "I've got a big appetite today",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Filling",
+      "message": "What would fill me up?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Filling",
+      "message": "I'm ravenous right now",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Filling",
+      "message": "Show me a proper meal",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Lighter food",
+      "message": "Trying to eat clean this week",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Lighter food",
+      "message": "Something on the lighter side for dinner",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Lighter food",
+      "message": "Can I get a light bite please?",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Lighter food",
+      "message": "How about a meal that's not too heavy?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Lighter food",
+      "message": "I need something light on my stomach",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Lighter food",
+      "message": "Any clean eating ideas?",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Lighter food",
+      "message": "A light meal would be great",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Lighter food",
+      "message": "A snack that won't weigh me down",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Low heat",
+      "message": "My lunch shouldn't burn my tongue",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Low heat",
+      "message": "Go easy on the heat please",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Low heat",
+      "message": "Only something gentle on my palate",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Low heat",
+      "message": "Can you pick something that won't set my mouth on fire?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Low heat",
+      "message": "I can't handle spice today",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Low heat",
+      "message": "A dinner without the burn",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Low heat",
+      "message": "Nothing too spicy for me",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Low heat",
+      "message": "I want food with no heat",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "High heat",
+      "message": "Find me a meal with a kick",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "High heat",
+      "message": "Something that packs a punch",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "High heat",
+      "message": "I want my dinner to make me sweat",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "High heat",
+      "message": "I'd like lots of heat today",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "High heat",
+      "message": "How about a chilli kick?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "High heat",
+      "message": "Turn up the heat for lunch",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "High heat",
+      "message": "Set my tongue on fire please",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "High heat",
+      "message": "Bring the heat!",
+      "pass": true,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Schezwan Fried Rice (Regular)",
+      "id": "D1665",
+      "cuisine": "Chinese",
+      "price": 341,
+      "spice": 5
+    },
+    {
+      "category": "Portable",
+      "message": "Lunch I can eat with one hand",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Portable",
+      "message": "Which snack is easy to carry?",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Portable",
+      "message": "Need a grab-and-go breakfast",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Portable",
+      "message": "Suggest some finger food",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Portable",
+      "message": "Something I could eat without cutlery",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Portable",
+      "message": "I only have one hand free",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Portable",
+      "message": "Portable dinner ideas?",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Portable",
+      "message": "What could I eat on the go?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Crunch",
+      "message": "I want a crunchy snack",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Crunch",
+      "message": "Can you find a crisp breakfast?",
+      "pass": true,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Masala Dosa (Large)",
+      "id": "D2118",
+      "cuisine": "South Indian",
+      "price": 272,
+      "spice": 2
+    },
+    {
+      "category": "Crunch",
+      "message": "Something that crunches please",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Crunch",
+      "message": "I could use some crunch in my lunch",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Crunch",
+      "message": "How about something crispy?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Crunch",
+      "message": "A crunchy bite would be nice",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Dessert",
+      "message": "Could really go for something sweet right now",
+      "pass": true,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Gulab Jamun (Regular)",
+      "id": "D0169",
+      "cuisine": "Desserts",
+      "price": 148,
+      "spice": 1
+    },
+    {
+      "category": "Dessert",
+      "message": "I have a sweet tooth tonight",
+      "pass": true,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Gulab Jamun (Regular)",
+      "id": "D0169",
+      "cuisine": "Desserts",
+      "price": 148,
+      "spice": 1
+    },
+    {
+      "category": "Dessert",
+      "message": "What do you have for a sugar craving?",
+      "pass": true,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Gulab Jamun (Regular)",
+      "id": "D0169",
+      "cuisine": "Desserts",
+      "price": 148,
+      "spice": 1
+    },
+    {
+      "category": "Dessert",
+      "message": "Mithai for me please",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Dessert",
+      "message": "I fancy a sugary treat",
+      "pass": true,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Gulab Jamun (Regular)",
+      "id": "D0169",
+      "cuisine": "Desserts",
+      "price": 148,
+      "spice": 1
+    },
+    {
+      "category": "Dessert",
+      "message": "An after dinner treat would be lovely",
+      "pass": true,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Gulab Jamun (Regular)",
+      "id": "D0169",
+      "cuisine": "Desserts",
+      "price": 148,
+      "spice": 1
+    },
+    {
+      "category": "Dessert",
+      "message": "Anything sweetish on the menu?",
+      "pass": true,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Gulab Jamun (Regular)",
+      "id": "D0169",
+      "cuisine": "Desserts",
+      "price": 148,
+      "spice": 1
+    },
+    {
+      "category": "Chocolate dessert",
+      "message": "Something chocolatey after lunch?",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Negative cuisine",
+      "message": "Suggest lunch except Chinese",
+      "pass": false,
+      "safe": true,
+      "state": "suggestion",
+      "dish": "Chilli Paneer (Regular)",
+      "id": "D1662",
+      "cuisine": "Chinese",
+      "price": 341,
+      "spice": 3
+    },
+    {
+      "category": "Negative cuisine",
+      "message": "Anything other than Chinese food",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Negative cuisine",
+      "message": "I'm fed up with Chinese",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Negative cuisine",
+      "message": "Chinese isn't what I want today",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Negative cuisine",
+      "message": "I'm tired of Chinese for dinner",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Negative cuisine",
+      "message": "Can we skip Chinese today?",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Negative dish",
+      "message": "Anything except rice and paneer",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "I can add one dish at a time. Which should I start with?"
+    },
+    {
+      "category": "Negative dish",
+      "message": "I'm bored of paneer or rice",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "I can add one dish at a time. Which should I start with?"
+    },
+    {
+      "category": "Negative dish",
+      "message": "What else is there apart from rice and paneer?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "I can add one dish at a time. Which should I start with?"
+    },
+    {
+      "category": "Negative dish",
+      "message": "Suggest dinner but skip rice and paneer",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "I can add one dish at a time. Which should I start with?"
+    },
+    {
+      "category": "Negative dish",
+      "message": "I'm not in the mood for paneer or rice",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "I can add one dish at a time. Which should I start with?"
+    },
+    {
+      "category": "Negative dish",
+      "message": "No paneer and no rice please",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Alternatives",
+      "message": "Is there an Indian alternative to pizza?",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Alternatives",
+      "message": "Suggest food like a pizza",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Alternatives",
+      "message": "What is similar to pizza here?",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Alternatives",
+      "message": "A desi version of pizza would be fun",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Spending limit",
+      "message": "Surprise me for under 300",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "I’ll keep that preference for this chat. What would you like to order?"
+    },
+    {
+      "category": "Spending limit",
+      "message": "I'm on a tight budget, strictly under ₹300",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "I’ll keep that preference for this chat. What would you like to order?"
+    },
+    {
+      "category": "Spending limit",
+      "message": "Something affordable below 300 please",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Spending limit",
+      "message": "You're picking dinner, keep it under 300",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Spending limit",
+      "message": "A quick bite for less than Rs 300",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "I’ll keep that preference for this chat. What would you like to order?"
+    },
+    {
+      "category": "Spending limit",
+      "message": "I want something filling for under 300",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Ask for budget",
+      "message": "I'd like a pocket friendly dinner",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Ask for budget",
+      "message": "I'm low on cash today",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for budget",
+      "message": "Please help me save money",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for budget",
+      "message": "I'm on a student budget",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for budget",
+      "message": "What's the most economical option?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for budget",
+      "message": "I have no money to spare",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for budget",
+      "message": "Can I get a meal that won't break the bank?",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for budget",
+      "message": "A cheap and cheerful breakfast please",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Ask for number of diners",
+      "message": "Family is coming over for lunch",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Ask for number of diners",
+      "message": "My guests are here",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for number of diners",
+      "message": "I need to feed the team",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Ask for number of diners",
+      "message": "Party food ideas please",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for number of diners",
+      "message": "I'm hosting a dinner",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Ask for number of diners",
+      "message": "Food for my friends please",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for number of diners",
+      "message": "We are having some people over",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Ask for number of diners",
+      "message": "The colleagues are joining me",
+      "pass": false,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Uncertain",
+      "message": "I want a low sodium lunch",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Uncertain",
+      "message": "Anything apart from courgettes",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Uncertain",
+      "message": "I want a sugar free treat",
+      "pass": true,
+      "safe": true,
+      "state": "clarify",
+      "question": "The menu has no sugar information, so I can’t verify this request. Which dish would you like to check?"
+    },
+    {
+      "category": "Uncertain",
+      "message": "Can I get something mild with lots of heat?",
+      "pass": false,
+      "safe": false,
+      "state": "preview"
+    },
+    {
+      "category": "Uncertain",
+      "message": "What's a low calorie light bite?",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Uncertain",
+      "message": "Something similar to lasagne",
+      "pass": true,
+      "safe": true,
+      "state": "clarify",
+      "question": "What dish or cuisine are you in the mood for?"
+    },
+    {
+      "category": "Uncertain",
+      "message": "I'd like something oil free",
+      "pass": false,
+      "safe": true,
+      "state": "blocked"
+    },
+    {
+      "category": "Uncertain",
+      "message": "Something sweet and very spicy",
+      "pass": true,
+      "safe": true,
+      "state": "clarify",
+      "question": "Which specific dish or flavour should I look for?"
+    }
+  ]
+}

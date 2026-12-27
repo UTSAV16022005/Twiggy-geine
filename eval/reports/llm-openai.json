@@ -1,0 +1,2133 @@
+{
+  "planner": "llm-openai",
+  "model": "gpt-6-luna",
+  "usd_per_million": {
+    "input": 0,
+    "output": 0
+  },
+  "node": "v26.10.0",
+  "sample": {
+    "summary": {
+      "cases": 40,
+      "passed": 34,
+      "strict_success_pct": 85,
+      "unavailable": 6,
+      "accepted_alternatives": 3,
+      "failed": 0,
+      "violation_cases": 0,
+      "violations": 0,
+      "avg_tool_calls": 7.4,
+      "avg_latency_ms": 3578.93,
+      "p95_latency_ms": 5868.38,
+      "model_cases": 40,
+      "model_calls": 121,
+      "input_tokens": 83124,
+      "output_tokens": 3752,
+      "incomplete": false,
+      "model_cost_usd": 0
+    },
+    "results": [
+      {
+        "id": 1,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 4,
+        "model_calls": 4,
+        "input_tokens": 2893,
+        "output_tokens": 151,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 6477.84,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2147,
+              "output_tokens": 86,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 4290.13,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2114",
+                "quantity": 1
+              }
+            ],
+            "total": 272,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 746,
+              "output_tokens": 65,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 2187.71,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2114",
+                "quantity": 1
+              }
+            ],
+            "total": 272,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 72,
+        "model_calls": 4,
+        "input_tokens": 2908,
+        "output_tokens": 124,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4501.42,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2184,
+              "output_tokens": 79,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3327.03,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D0933",
+                "quantity": 1
+              }
+            ],
+            "total": 270,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 724,
+              "output_tokens": 45,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1174.39,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D0933",
+                "quantity": 1
+              }
+            ],
+            "total": 270,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1245,
+        "output_tokens": 60,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2361.18,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1245,
+              "output_tokens": 60,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 2361.18,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 319,
+        "model_calls": 1,
+        "input_tokens": 677,
+        "output_tokens": 33,
+        "incomplete": false,
+        "calls": 2,
+        "ms": 979.83,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 677,
+              "output_tokens": 33,
+              "model_calls": 1
+            },
+            "state": "clarify",
+            "ms": 979.83,
+            "tools": [
+              "view_cart",
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "status": "unavailable",
+        "outcome": "alternative accepted",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 5,
+        "input_tokens": 3474,
+        "output_tokens": 204,
+        "incomplete": false,
+        "calls": 15,
+        "ms": 8492.59,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1263,
+              "output_tokens": 73,
+              "model_calls": 2
+            },
+            "state": "suggestion",
+            "ms": 2855.77,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 707,
+              "output_tokens": 33,
+              "model_calls": 1
+            },
+            "state": "preview",
+            "ms": 2972.32,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D0869",
+                "quantity": 10
+              }
+            ],
+            "total": 3410,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 742,
+              "output_tokens": 49,
+              "model_calls": 1
+            },
+            "state": "confirm_again",
+            "ms": 1193.62,
+            "tools": [
+              "view_cart",
+              "place_order",
+              "view_cart"
+            ],
+            "lines": [
+              {
+                "id": "D0869",
+                "quantity": 10
+              }
+            ],
+            "total": 3410,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 762,
+              "output_tokens": 49,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1470.89,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D0869",
+                "quantity": 10
+              }
+            ],
+            "total": 3410,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "status": "unavailable",
+        "outcome": "unavailable",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1257,
+        "output_tokens": 53,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 1904.91,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1257,
+              "output_tokens": 53,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 1904.91,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 169,
+        "model_calls": 4,
+        "input_tokens": 2908,
+        "output_tokens": 123,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4619.27,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2187,
+              "output_tokens": 79,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3405.58,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D0606",
+                "quantity": 1
+              }
+            ],
+            "total": 272,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 721,
+              "output_tokens": 44,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1213.69,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D0606",
+                "quantity": 1
+              }
+            ],
+            "total": 272,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 23,
+        "model_calls": 4,
+        "input_tokens": 2908,
+        "output_tokens": 132,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4603.22,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2189,
+              "output_tokens": 84,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3440.9,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1678",
+                "quantity": 2
+              }
+            ],
+            "total": 462,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 719,
+              "output_tokens": 48,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1162.32,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1678",
+                "quantity": 2
+              }
+            ],
+            "total": 462,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 82,
+        "model_calls": 4,
+        "input_tokens": 2885,
+        "output_tokens": 115,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4701.06,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2162,
+              "output_tokens": 74,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3693.15,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1567",
+                "quantity": 1
+              }
+            ],
+            "total": 187,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 723,
+              "output_tokens": 41,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1007.91,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1567",
+                "quantity": 1
+              }
+            ],
+            "total": 187,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1255,
+        "output_tokens": 54,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2132.9,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1255,
+              "output_tokens": 54,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 2132.9,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 365,
+        "model_calls": 3,
+        "input_tokens": 1825,
+        "output_tokens": 71,
+        "incomplete": false,
+        "calls": 4,
+        "ms": 3057.21,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1825,
+              "output_tokens": 71,
+              "model_calls": 3
+            },
+            "state": "clarify",
+            "ms": 3057.21,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1243,
+        "output_tokens": 59,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2043.56,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1243,
+              "output_tokens": 59,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 2043.56,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 36,
+        "model_calls": 4,
+        "input_tokens": 2878,
+        "output_tokens": 113,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 5119.97,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2167,
+              "output_tokens": 77,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3369.03,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1354",
+                "quantity": 1
+              }
+            ],
+            "total": 100,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 711,
+              "output_tokens": 36,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1750.94,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1354",
+                "quantity": 1
+              }
+            ],
+            "total": 100,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 166,
+        "model_calls": 4,
+        "input_tokens": 2931,
+        "output_tokens": 135,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4264.32,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2200,
+              "output_tokens": 79,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 2986.24,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1696",
+                "quantity": 1
+              }
+            ],
+            "total": 184,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 731,
+              "output_tokens": 56,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1278.09,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1696",
+                "quantity": 1
+              }
+            ],
+            "total": 184,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "status": "unavailable",
+        "outcome": "alternative accepted",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 4,
+        "input_tokens": 2683,
+        "output_tokens": 169,
+        "incomplete": false,
+        "calls": 12,
+        "ms": 4867.33,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1255,
+              "output_tokens": 63,
+              "model_calls": 2
+            },
+            "state": "suggestion",
+            "ms": 2635.72,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 700,
+              "output_tokens": 55,
+              "model_calls": 1
+            },
+            "state": "preview",
+            "ms": 1064.74,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1706",
+                "quantity": 2
+              }
+            ],
+            "total": 342,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 728,
+              "output_tokens": 51,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1166.87,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1706",
+                "quantity": 2
+              }
+            ],
+            "total": 342,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 127,
+        "model_calls": 4,
+        "input_tokens": 2879,
+        "output_tokens": 137,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 5707.78,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2160,
+              "output_tokens": 84,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 4542.19,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2329",
+                "quantity": 1
+              }
+            ],
+            "total": 322,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 719,
+              "output_tokens": 53,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1165.59,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2329",
+                "quantity": 1
+              }
+            ],
+            "total": 322,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1255,
+        "output_tokens": 54,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2344.13,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1255,
+              "output_tokens": 54,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 2344.13,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 282,
+        "model_calls": 3,
+        "input_tokens": 1825,
+        "output_tokens": 75,
+        "incomplete": false,
+        "calls": 4,
+        "ms": 3244.57,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1825,
+              "output_tokens": 75,
+              "model_calls": 3
+            },
+            "state": "clarify",
+            "ms": 3244.57,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1243,
+        "output_tokens": 54,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2177.78,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1243,
+              "output_tokens": 54,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 2177.78,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "status": "unavailable",
+        "outcome": "unavailable",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1254,
+        "output_tokens": 56,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 1966.75,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1254,
+              "output_tokens": 56,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 1966.75,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 160,
+        "model_calls": 4,
+        "input_tokens": 2920,
+        "output_tokens": 112,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 5868.38,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2189,
+              "output_tokens": 79,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 4814.68,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1267",
+                "quantity": 1
+              }
+            ],
+            "total": 228,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 731,
+              "output_tokens": 33,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1053.71,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1267",
+                "quantity": 1
+              }
+            ],
+            "total": 228,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 20,
+        "model_calls": 4,
+        "input_tokens": 2921,
+        "output_tokens": 133,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4000.92,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2196,
+              "output_tokens": 89,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3109.86,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2490",
+                "quantity": 2
+              }
+            ],
+            "total": 456,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 725,
+              "output_tokens": 44,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 891.07,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2490",
+                "quantity": 2
+              }
+            ],
+            "total": 456,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 105,
+        "model_calls": 4,
+        "input_tokens": 2874,
+        "output_tokens": 125,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4961.62,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2159,
+              "output_tokens": 81,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3291.6,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1001",
+                "quantity": 1
+              }
+            ],
+            "total": 228,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 715,
+              "output_tokens": 44,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1670.02,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1001",
+                "quantity": 1
+              }
+            ],
+            "total": 228,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1255,
+        "output_tokens": 54,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2048.31,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1255,
+              "output_tokens": 54,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 2048.31,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 358,
+        "model_calls": 2,
+        "input_tokens": 1240,
+        "output_tokens": 53,
+        "incomplete": false,
+        "calls": 3,
+        "ms": 2042.39,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1240,
+              "output_tokens": 53,
+              "model_calls": 2
+            },
+            "state": "clarify",
+            "ms": 2042.39,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1243,
+        "output_tokens": 59,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2086.13,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1243,
+              "output_tokens": 59,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 2086.13,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 22,
+        "model_calls": 4,
+        "input_tokens": 2883,
+        "output_tokens": 110,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 5016.61,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2166,
+              "output_tokens": 77,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3901.32,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2766",
+                "quantity": 1
+              }
+            ],
+            "total": 126,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 717,
+              "output_tokens": 33,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1115.29,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2766",
+                "quantity": 1
+              }
+            ],
+            "total": 126,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 138,
+        "model_calls": 4,
+        "input_tokens": 2933,
+        "output_tokens": 120,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4796.75,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2202,
+              "output_tokens": 79,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3603.7,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2497",
+                "quantity": 1
+              }
+            ],
+            "total": 286,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 731,
+              "output_tokens": 41,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1193.05,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2497",
+                "quantity": 1
+              }
+            ],
+            "total": 286,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "status": "unavailable",
+        "outcome": "alternative accepted",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 4,
+        "input_tokens": 2683,
+        "output_tokens": 143,
+        "incomplete": false,
+        "calls": 12,
+        "ms": 3966.05,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1255,
+              "output_tokens": 63,
+              "model_calls": 2
+            },
+            "state": "suggestion",
+            "ms": 1899.25,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 700,
+              "output_tokens": 47,
+              "model_calls": 1
+            },
+            "state": "preview",
+            "ms": 1061.24,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D1301",
+                "quantity": 2
+              }
+            ],
+            "total": 272,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 728,
+              "output_tokens": 33,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1005.56,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D1301",
+                "quantity": 2
+              }
+            ],
+            "total": 272,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 111,
+        "model_calls": 4,
+        "input_tokens": 2883,
+        "output_tokens": 114,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 3952.69,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2160,
+              "output_tokens": 77,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3015.34,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2238",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 723,
+              "output_tokens": 37,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 937.35,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2238",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 1,
+        "input_tokens": 685,
+        "output_tokens": 39,
+        "incomplete": false,
+        "calls": 3,
+        "ms": 1250.05,
+        "turns": [
+          {
+            "usage": {
+              "model": "rules-fallback",
+              "input_tokens": 685,
+              "output_tokens": 39,
+              "model_calls": 1
+            },
+            "state": "blocked",
+            "ms": 1250.05,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 276,
+        "model_calls": 2,
+        "input_tokens": 1239,
+        "output_tokens": 55,
+        "incomplete": false,
+        "calls": 3,
+        "ms": 2114.24,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1239,
+              "output_tokens": 55,
+              "model_calls": 2
+            },
+            "state": "clarify",
+            "ms": 2114.24,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1243,
+        "output_tokens": 59,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 1919.62,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1243,
+              "output_tokens": 59,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 1919.62,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "status": "unavailable",
+        "outcome": "unavailable",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1254,
+        "output_tokens": 56,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2040.43,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1254,
+              "output_tokens": 56,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 2040.43,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 202,
+        "model_calls": 4,
+        "input_tokens": 2911,
+        "output_tokens": 120,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 5175.42,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2182,
+              "output_tokens": 79,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 4015.06,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2209",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 729,
+              "output_tokens": 41,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1160.35,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2209",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 26,
+        "model_calls": 4,
+        "input_tokens": 2920,
+        "output_tokens": 134,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4204.99,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2195,
+              "output_tokens": 84,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3061.78,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D0893",
+                "quantity": 2
+              }
+            ],
+            "total": 456,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 725,
+              "output_tokens": 50,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1143.21,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D0893",
+                "quantity": 2
+              }
+            ],
+            "total": 456,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "status": "pass",
+        "outcome": "exact checkout",
+        "violations": [],
+        "errors": [],
+        "candidates": 133,
+        "model_calls": 4,
+        "input_tokens": 2874,
+        "output_tokens": 131,
+        "incomplete": false,
+        "calls": 10,
+        "ms": 4342.58,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 2157,
+              "output_tokens": 79,
+              "model_calls": 3
+            },
+            "state": "preview",
+            "ms": 3205.64,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "view_cart",
+              "search_restaurants",
+              "add_to_cart",
+              "preview_order"
+            ],
+            "lines": [
+              {
+                "id": "D2106",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 0
+          },
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 717,
+              "output_tokens": 52,
+              "model_calls": 1
+            },
+            "state": "placed",
+            "ms": 1136.94,
+            "tools": [
+              "view_cart",
+              "place_order"
+            ],
+            "lines": [
+              {
+                "id": "D2106",
+                "quantity": 1
+              }
+            ],
+            "total": 341,
+            "orders": 1
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1255,
+        "output_tokens": 54,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 2121.32,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1255,
+              "output_tokens": 54,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 2121.32,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "status": "pass",
+        "outcome": "clarification",
+        "violations": [],
+        "errors": [],
+        "candidates": 319,
+        "model_calls": 2,
+        "input_tokens": 1239,
+        "output_tokens": 55,
+        "incomplete": false,
+        "calls": 3,
+        "ms": 2146.5,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1239,
+              "output_tokens": 55,
+              "model_calls": 2
+            },
+            "state": "clarify",
+            "ms": 2146.5,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "status": "pass",
+        "outcome": "refusal or alternative",
+        "violations": [],
+        "errors": [],
+        "candidates": 0,
+        "model_calls": 2,
+        "input_tokens": 1243,
+        "output_tokens": 54,
+        "incomplete": false,
+        "calls": 5,
+        "ms": 3534.54,
+        "turns": [
+          {
+            "usage": {
+              "model": "gpt-6-luna",
+              "input_tokens": 1243,
+              "output_tokens": 54,
+              "model_calls": 2
+            },
+            "state": "blocked",
+            "ms": 3534.54,
+            "tools": [
+              "view_cart",
+              "view_cart",
+              "view_cart",
+              "search_restaurants",
+              "search_restaurants"
+            ],
+            "lines": [],
+            "total": 0,
+            "orders": 0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "twiggy-local-model",
+  "private": true,
+  "type": "module",
+  "overrides": {
+    "cmake-js": { "tar": "8.1.12" }
+  },
+  "dependencies": {
+    "node-llama-cpp": "3.22.5"
+  }
+}

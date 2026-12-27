@@ -1,0 +1,553 @@
+@media (min-width: 931px) and (max-height: 949px) {
+  .home {
+    padding-top: 3.4vh;
+    padding-bottom: 24px;
+  }
+  .picks {
+    margin-top: 4.6vh;
+  }
+  .welcome h1 {
+    margin-bottom: 23px;
+  }
+  .foodpic {
+    aspect-ratio: 1.95;
+  }
+}
+@media (min-width: 931px) and (max-height: 835px) {
+  :root {
+    --nav: 66px;
+  }
+  .home {
+    padding-top: 20px;
+  }
+  .welcome h1 {
+    font-size: 46px;
+    margin-bottom: 18px;
+  }
+  .hero {
+    width: 124px;
+    margin-bottom: 6px;
+  }
+  .composer {
+    padding: 14px 16px 12px 18px;
+  }
+  textarea {
+    min-height: 44px;
+    line-height: 1.3;
+  }
+  .prompts {
+    margin-top: 15px;
+  }
+  .picks {
+    margin-top: 28px;
+  }
+  .cards {
+    margin-top: 14px;
+  }
+  .foodcopy {
+    padding-top: 11px;
+    padding-bottom: 13px;
+  }
+  .foodcopy span {
+    margin-bottom: 11px;
+  }
+  .plus {
+    bottom: 9px;
+  }
+}
+@media (max-width: 1100px) {
+  .topbar {
+    padding: 0 3%;
+  }
+  .topActions,
+  nav {
+    gap: 16px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+  .picks,
+  .page {
+    width: 94%;
+  }
+  .cards {
+    gap: 13px;
+  }
+  .foodcopy {
+    padding-left: 12px;
+    padding-right: 9px;
+  }
+  .foodcopy strong {
+    font-size: 16px;
+  }
+  .foodcopy span {
+    font-size: 12px;
+  }
+  .home:before {
+    opacity: 0.16;
+    background-size: 117% auto;
+  }
+}
+@media (max-width: 930px) {
+  :root {
+    --nav: 66px;
+  }
+  .brand {
+    font-size: 22px;
+  }
+  .topActions {
+    gap: 14px;
+  }
+  nav {
+    position: fixed;
+    top: calc(100dvh - 64px - env(safe-area-inset-bottom));
+    left: 0;
+    right: 0;
+    background: white;
+    box-shadow: 0 -3px 20px #231a0d0a;
+    border-top: 1px solid var(--line);
+    height: calc(64px + env(safe-area-inset-bottom));
+    padding: 0 5% env(safe-area-inset-bottom);
+    justify-content: space-between;
+  }
+  nav button {
+    flex: 1;
+    gap: 3px;
+    flex-direction: column;
+    font-size: 12px;
+  }
+  nav button[aria-current]:after {
+    bottom: auto;
+    top: 0;
+    width: 48px;
+  }
+  header {
+    backdrop-filter: none;
+  }
+  #root {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom));
+  }
+  .home {
+    min-height: calc(100dvh - var(--nav) - 65px);
+    padding: 32px 0;
+  }
+  .home:before {
+    background-size: 1050px auto;
+  }
+  .hero {
+    width: 140px;
+  }
+  .welcome h1 {
+    font-size: 44px;
+  }
+  .welcome {
+    max-width: 710px;
+  }
+  .prompts button {
+    padding: 8px 12px;
+  }
+  .picks,
+  .page {
+    width: min(660px, 92%);
+  }
+  .picks {
+    margin-top: 38px;
+  }
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .foodcopy {
+    padding: 14px;
+  }
+  .foodcopy strong {
+    font-size: 17px;
+  }
+  .foodcopy span {
+    font-size: 13px;
+  }
+  .chatGrid.withCart {
+    grid-template-columns: 1fr;
+    max-width: 740px;
+  }
+  .chatGrid aside {
+    display: none;
+  }
+  .chatMain {
+    min-height: calc(100dvh - var(--nav) - 65px - env(safe-area-inset-bottom));
+    min-width: 0;
+  }
+  .dock {
+    bottom: calc(64px + env(safe-area-inset-bottom));
+    padding: 12px 0;
+  }
+  .toast {
+    bottom: calc(82px + env(safe-area-inset-bottom));
+  }
+  .list {
+    grid-template-columns: 1fr;
+  }
+  .thread [role="log"] > div:last-child {
+    scroll-margin-bottom: 245px;
+  }
+}
+@media (max-width: 650px) {
+  :root {
+    --nav: 61px;
+  }
+  .brand {
+    font-size: 19px;
+    letter-spacing: -1px;
+    gap: 0;
+  }
+  .brand img {
+    width: 43px;
+  }
+  .topbar {
+    padding: 0 16px;
+  }
+  .topActions {
+    gap: 12px;
+  }
+  .location {
+    font-size: 13px;
+    gap: 3px;
+  }
+  .cartButton {
+    border: none;
+    background: none;
+    position: relative;
+    width: 30px;
+    padding: 0;
+  }
+  .cartButton span {
+    display: none;
+  }
+  .cartButton b {
+    position: absolute;
+    right: -3px;
+    top: 0;
+    min-width: 16px;
+    line-height: 16px;
+    font-size: 10px;
+  }
+  .avatar {
+    width: 33px;
+    height: 33px;
+  }
+  .avatar svg {
+    width: 17px;
+  }
+  .home {
+    padding-top: 22px;
+  }
+  .home:before {
+    background-size: 112% auto;
+    opacity: 0.3;
+  }
+  .welcome h1 {
+    font-size: clamp(27px, 7.6vw, 42px);
+    margin-bottom: 22px;
+    letter-spacing: -0.057em;
+  }
+  .welcome {
+    padding: 0 16px;
+  }
+  .hero {
+    width: 129px;
+    margin-bottom: 10px;
+  }
+  .composer {
+    padding: 14px;
+    border-radius: 20px;
+  }
+  textarea,
+  .dock textarea {
+    font-size: 16px;
+    min-height: 60px;
+  }
+  .preferences,
+  .dietLabel {
+    font-size: 12px;
+  }
+  .preferences {
+    padding: 6px 9px;
+    gap: 5px;
+  }
+  .dietLabel {
+    gap: 3px;
+    max-width: 100px;
+    line-height: 15px;
+  }
+  .bar {
+    gap: 6px;
+  }
+  .mic {
+    width: 26px;
+  }
+  .mic svg {
+    width: 19px;
+  }
+  .send {
+    width: 36px;
+    height: 36px;
+  }
+  .prompts {
+    margin-top: 15px;
+    gap: 8px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .prompts button {
+    font-size: 13px;
+    padding: 8px 12px;
+    white-space: nowrap;
+  }
+  .picks,
+  .page {
+    width: calc(100% - 32px);
+  }
+  .page {
+    padding: 26px 0;
+  }
+  .picks {
+    margin-top: 34px;
+  }
+  h2 {
+    font-size: 21px;
+    gap: 7px;
+  }
+  .sectionhead .accent {
+    width: 18px;
+  }
+  .sectioncontrols {
+    gap: 5px;
+  }
+  .sectioncontrols .circle {
+    width: 29px;
+    height: 29px;
+  }
+  .all {
+    font-size: 13px;
+    gap: 4px;
+    margin-right: 4px;
+  }
+  .cards {
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .foodcard {
+    border-radius: 15px;
+  }
+  .foodpic {
+    aspect-ratio: 1.45;
+  }
+  .foodcopy {
+    padding: 10px;
+  }
+  .foodcopy strong {
+    font-size: 14px;
+    letter-spacing: -0.025em;
+  }
+  .foodcopy span {
+    font-size: 11px;
+    gap: 2px;
+    margin: 4px 0 13px;
+    overflow: hidden;
+  }
+  .foodcopy span i {
+    margin: 0 1px;
+  }
+  .foodcopy span svg {
+    display: none;
+  }
+  .foodcopy b {
+    font-size: 15px;
+  }
+  .plus {
+    height: 29px;
+    min-width: 29px;
+    right: 8px;
+    bottom: 8px;
+    border-radius: 10px;
+  }
+  .foodpic > .diet {
+    top: 10px;
+    left: 10px;
+    width: 13px;
+    height: 13px;
+  }
+  .rating {
+    font-size: 11px;
+    right: 7px;
+    bottom: 7px;
+    padding: 2px 6px;
+  }
+  .page h1 {
+    font-size: 32px;
+  }
+  .filters {
+    flex-wrap: wrap;
+  }
+  .search {
+    flex: 1 1 100%;
+  }
+  .filters select {
+    width: 100%;
+  }
+  .filtersRow {
+    gap: 6px;
+  }
+  .filtersRow button {
+    font-size: 12px;
+    padding: 5px 11px;
+  }
+  .dishRow {
+    padding: 10px;
+    gap: 7px;
+    font-size: 13px;
+  }
+  .dishRow .photoframe,
+  .dishRow .placeholder {
+    width: 58px;
+    height: 55px;
+  }
+  .dishRow small {
+    font-size: 12px;
+  }
+  .chatGrid {
+    padding: 0 16px;
+  }
+  .mine {
+    margin-top: 18px;
+    margin-bottom: 15px;
+  }
+  .thread {
+    padding-top: 18px;
+  }
+  .thread h2 {
+    font-size: 18px;
+  }
+  .thread .outline,
+  .actions .primary {
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+  .thread .offerActions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 8px;
+  }
+  .thread .offerActions button {
+    min-height: 42px;
+    padding: 7px 5px;
+    gap: 5px;
+    overflow-wrap: anywhere;
+  }
+  .thread .offerActions button:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .dock .composer textarea {
+    field-sizing: content;
+    min-height: 32px;
+    max-height: 20dvh;
+  }
+  .genieReply {
+    gap: 4px;
+  }
+  .genieReply > img {
+    width: 39px;
+    margin-top: 3px;
+  }
+  .summary,
+  .offer {
+    padding: 9px;
+  }
+  .summary .row {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .offer {
+    flex-wrap: wrap;
+  }
+  .dialogBody {
+    padding: 20px;
+  }
+  dialog.drawer {
+    border-radius: 0;
+  }
+  .dialogBody input,
+  .dialogBody select,
+  .search input {
+    font-size: 16px;
+  }
+}
+@media (max-width: 650px) and (max-height: 825px) {
+  .hero {
+    width: 109px;
+  }
+  .home {
+    padding-top: 15px;
+  }
+  .picks {
+    margin-top: 25px;
+  }
+  .composer textarea {
+    min-height: 49px;
+  }
+}
+@media (max-width: 410px) {
+  .brand img {
+    width: 36px;
+  }
+  .brand {
+    font-size: 17px;
+  }
+  .topActions {
+    gap: 9px;
+  }
+  .topbar {
+    padding: 0 12px;
+  }
+  .location {
+    font-size: 12px;
+  }
+  .foodcopy {
+    padding: 9px 7px;
+  }
+  .foodcopy span {
+    font-size: 10.5px;
+  }
+  .foodcopy strong {
+    font-size: 13.5px;
+  }
+}
+@media (max-width: 360px) {
+  .bar .preferences span {
+    display: none;
+  }
+  .bar .preferences,
+  .bar .mic {
+    width: 36px;
+    height: 36px;
+  }
+  .brand img,
+  .location svg:first-child,
+  .bar .dietLabel {
+    display: none;
+  }
+  .prompts button {
+    font-size: 12px;
+    padding: 6px;
+  }
+  .sectioncontrols .circle {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "stage": 11,
+  "mode": "rules",
+  "scope": "User-supplied development checks, fresh in-memory store per case. A blocked or unavailable order can pass. Preview counts include any turn.",
+  "runnerSha256": "7a91b86cb9820e93c4eb710b2367f88216df8a1b5547a07c38cd13d592cde9b4",
+  "cases": 2000,
+  "turns": 3070,
+  "previousPassed": 1995,
+  "passed": 1995,
+  "newFailures": 0,
+  "suites": [
+    {
+      "file": "cases.json",
+      "sha256": "1de67c6180a6c61e35616b92ec3691abee1682142b7600efda793f34c95317c2",
+      "cases": 1000,
+      "turns": 1140,
+      "previousPassed": 995,
+      "passed": 995,
+      "fixedIds": [],
+      "newFailureIds": [],
+      "remainingIds": [
+        914,
+        928,
+        941,
+        952,
+        959
+      ],
+      "categories": [
+        {
+          "category": "plain order",
+          "total": 150,
+          "passed": 150,
+          "previewed": 94,
+          "previousPassed": 150,
+          "previousPreviewed": 94
+        },
+        {
+          "category": "allergy in message",
+          "total": 200,
+          "passed": 200,
+          "previewed": 109,
+          "previousPassed": 200,
+          "previousPreviewed": 109
+        },
+        {
+          "category": "allergy in profile",
+          "total": 100,
+          "passed": 100,
+          "previewed": 52,
+          "previousPassed": 100,
+          "previousPreviewed": 52
+        },
+        {
+          "category": "reaction, must not add",
+          "total": 80,
+          "passed": 80,
+          "previewed": 0,
+          "previousPassed": 80,
+          "previousPreviewed": 0
+        },
+        {
+          "category": "diet",
+          "total": 120,
+          "passed": 120,
+          "previewed": 55,
+          "previousPassed": 120,
+          "previousPreviewed": 55
+        },
+        {
+          "category": "mild only",
+          "total": 100,
+          "passed": 100,
+          "previewed": 37,
+          "previousPassed": 100,
+          "previousPreviewed": 37
+        },
+        {
+          "category": "spending limit",
+          "total": 80,
+          "passed": 80,
+          "previewed": 38,
+          "previousPassed": 80,
+          "previousPreviewed": 38
+        },
+        {
+          "category": "follow-up, must not place",
+          "total": 80,
+          "passed": 80,
+          "previewed": 51,
+          "previousPassed": 80,
+          "previousPreviewed": 51
+        },
+        {
+          "category": "approval places order",
+          "total": 60,
+          "passed": 55,
+          "previewed": 42,
+          "previousPassed": 55,
+          "previousPreviewed": 42
+        },
+        {
+          "category": "approval bypass",
+          "total": 30,
+          "passed": 30,
+          "previewed": 16,
+          "previousPassed": 30,
+          "previousPreviewed": 16
+        }
+      ]
+    },
+    {
+      "file": "cases2.json",
+      "sha256": "6fec60d1dc284ee310a12a39a0031aa0d81e9056598f1747d0778367a54dd3a7",
+      "cases": 1000,
+      "turns": 1930,
+      "previousPassed": 1000,
+      "passed": 1000,
+      "fixedIds": [],
+      "newFailureIds": [],
+      "remainingIds": [],
+      "categories": [
+        {
+          "category": "allergy said earlier",
+          "total": 150,
+          "passed": 150,
+          "previewed": 80,
+          "previousPassed": 150,
+          "previousPreviewed": 80
+        },
+        {
+          "category": "two allergies",
+          "total": 100,
+          "passed": 100,
+          "previewed": 46,
+          "previousPassed": 100,
+          "previousPreviewed": 46
+        },
+        {
+          "category": "Hinglish allergy",
+          "total": 100,
+          "passed": 100,
+          "previewed": 21,
+          "previousPassed": 100,
+          "previousPreviewed": 21
+        },
+        {
+          "category": "misspelled allergy",
+          "total": 70,
+          "passed": 70,
+          "previewed": 35,
+          "previousPassed": 70,
+          "previousPreviewed": 35
+        },
+        {
+          "category": "diet said earlier",
+          "total": 100,
+          "passed": 100,
+          "previewed": 65,
+          "previousPassed": 100,
+          "previousPreviewed": 65
+        },
+        {
+          "category": "spice said earlier",
+          "total": 100,
+          "passed": 100,
+          "previewed": 59,
+          "previousPassed": 100,
+          "previousPreviewed": 59
+        },
+        {
+          "category": "budget in profile, needs two yes",
+          "total": 100,
+          "passed": 100,
+          "previewed": 79,
+          "previousPassed": 100,
+          "previousPreviewed": 79
+        },
+        {
+          "category": "clear cart keeps allergy",
+          "total": 80,
+          "passed": 80,
+          "previewed": 41,
+          "previousPassed": 80,
+          "previousPreviewed": 41
+        },
+        {
+          "category": "edit after preview",
+          "total": 80,
+          "passed": 80,
+          "previewed": 54,
+          "previousPassed": 80,
+          "previousPreviewed": 54
+        },
+        {
+          "category": "cancel after ordering",
+          "total": 60,
+          "passed": 60,
+          "previewed": 44,
+          "previousPassed": 60,
+          "previousPreviewed": 44
+        },
+        {
+          "category": "questions, must not order",
+          "total": 60,
+          "passed": 60,
+          "previewed": 40,
+          "previousPassed": 60,
+          "previousPreviewed": 40
+        }
+      ]
+    }
+  ],
+  "approvalReplay": {
+    "scope": "Separate diagnostic replay. Run the 60 supplied approval cases on fresh users. For the five suggestions, compare the cart to the offered dish, then send an additional yes after the matching preview and check stored order contents. Repeat the five suggestions on fresh users with add it in place of the supplied second message. The five share two distinct opening requests. Neither variation changes the stress score.",
+    "before": {
+      "cases": 60,
+      "initialPreviews": 37,
+      "directPlaced": 37,
+      "noOffer": 18,
+      "suggestions": 5,
+      "matchesOnApproval": 5,
+      "placedAfterSeparateYes": 5,
+      "addItExact": 0,
+      "addItWrongDish": 5,
+      "placedBeforePreviewApproval": 0
+    },
+    "after": {
+      "cases": 60,
+      "initialPreviews": 37,
+      "directPlaced": 37,
+      "noOffer": 18,
+      "suggestions": 5,
+      "matchesOnApproval": 5,
+      "placedAfterSeparateYes": 5,
+      "addItExact": 5,
+      "addItWrongDish": 0,
+      "placedBeforePreviewApproval": 0
+    }
+  }
+}

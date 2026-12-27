@@ -1,0 +1,122 @@
+.chatMemory {
+  margin: 16px 0 0 58px;
+  border: 1px solid #ecded2;
+  background: #fffaf5;
+  border-radius: 16px;
+  font-size: 14px;
+  scroll-margin: 76px 0 210px;
+  color: var(--ink);
+}
+.memoryToggle {
+  background: transparent;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+  padding: 12px 15px;
+  color: var(--ink);
+  font-size: 14px;
+  border: 0;
+  border-radius: 16px;
+}
+.memoryToggle svg {
+  color: #bb4206;
+  flex-shrink: 0;
+}
+.memoryToggle span {
+  color: #6a5042;
+  font-size: 13px;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.memoryToggle[aria-expanded="true"] svg:last-child {
+  transform: rotate(180deg);
+}
+#memory-panel {
+  border-top: 1px solid #ecded2;
+  padding: 15px 16px 17px;
+}
+.memoryProtection {
+  display: flex;
+  gap: 9px;
+  color: #215449;
+  line-height: 1.45;
+}
+.memoryProtection strong {
+  color: #9e3714;
+}
+.chatMemory dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.chatMemory dt,
+.chatMemory small {
+  color: #685c54;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.chatMemory dd {
+  margin: 2px 0 0;
+  font-weight: 650;
+  text-transform: capitalize;
+}
+.chatMemory form {
+  margin: 12px 0;
+}
+.chatMemory form label {
+  font-size: 13px;
+  font-weight: 600;
+}
+.chatMemory form div {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+.chatMemory form input {
+  min-width: 0;
+  max-width: 160px;
+  width: 50%;
+  font: inherit;
+  border: 1px solid #cfbfb1;
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: white;
+  color: inherit;
+}
+.memoryRetry {
+  border: 0;
+  border-radius: 10px;
+  color: white;
+  background: #a83908;
+  font-weight: 650;
+  padding: 9px 13px;
+}
+.chatMemory small {
+  display: block;
+  margin-top: 12px;
+}
+@media (max-width: 650px) {
+  .chatMemory {
+    margin-left: 0;
+    scroll-margin-bottom: 235px;
+  }
+  .memoryToggle {
+    padding: 11px;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .memoryToggle span {
+    order: 4;
+    flex-basis: 100%;
+    padding-left: 24px;
+  }
+  .memoryToggle svg:last-child {
+    margin-left: auto;
+  }
+  .chatMemory dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

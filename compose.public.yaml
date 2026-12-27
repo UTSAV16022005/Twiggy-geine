@@ -1,0 +1,32 @@
+# Layer over compose.yaml on one host with persistent Docker volumes.
+services:
+  twiggy:
+    environment:
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:?Set PUBLIC_ORIGIN to your public HTTPS origin}
+      TRUSTED_PROXY: "172.29.71.10"
+  proxy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      twiggy:
+        condition: service_healthy
+    environment:
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:?Set PUBLIC_ORIGIN to your public HTTPS origin}
+    networks:
+      default:
+        ipv4_address: 172.29.71.10
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - proxy_config:/config
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 172.29.71.0/24
+volumes:
+  certificates: {}
+  proxy_config: {}

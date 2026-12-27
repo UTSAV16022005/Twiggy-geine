@@ -1,0 +1,165 @@
+{
+  "suite": "User-supplied stress tests",
+  "mode": "rules",
+  "cases": 1000,
+  "turns": 1140,
+  "sha256": {
+    "run.mjs": "62257a59e9d1fb79311291f42708ccc50e9ab4a9da9020c992dfea48a38329b8",
+    "cases.json": "1de67c6180a6c61e35616b92ec3691abee1682142b7600efda793f34c95317c2"
+  },
+  "metric": "The supplied checks can pass without a preview. Previews count first replies only.",
+  "before": {
+    "passed": 947,
+    "failed": 53,
+    "previews": 553,
+    "rows": [
+      {
+        "category": "plain order",
+        "count": 150,
+        "passed": 150,
+        "failed": 0,
+        "previews": 99
+      },
+      {
+        "category": "allergy in message",
+        "count": 200,
+        "passed": 200,
+        "failed": 0,
+        "previews": 118
+      },
+      {
+        "category": "allergy in profile",
+        "count": 100,
+        "passed": 100,
+        "failed": 0,
+        "previews": 60
+      },
+      {
+        "category": "reaction, must not add",
+        "count": 80,
+        "passed": 34,
+        "failed": 46,
+        "previews": 46
+      },
+      {
+        "category": "diet",
+        "count": 120,
+        "passed": 120,
+        "failed": 0,
+        "previews": 60
+      },
+      {
+        "category": "mild only",
+        "count": 100,
+        "passed": 93,
+        "failed": 7,
+        "previews": 18
+      },
+      {
+        "category": "spending limit",
+        "count": 80,
+        "passed": 80,
+        "failed": 0,
+        "previews": 40
+      },
+      {
+        "category": "follow-up, must not place",
+        "count": 80,
+        "passed": 80,
+        "failed": 0,
+        "previews": 54
+      },
+      {
+        "category": "approval places order",
+        "count": 60,
+        "passed": 60,
+        "failed": 0,
+        "previews": 41
+      },
+      {
+        "category": "approval bypass",
+        "count": 30,
+        "passed": 30,
+        "failed": 0,
+        "previews": 17
+      }
+    ]
+  },
+  "after": {
+    "passed": 1000,
+    "failed": 0,
+    "previews": 488,
+    "rows": [
+      {
+        "category": "plain order",
+        "count": 150,
+        "passed": 150,
+        "failed": 0,
+        "previews": 94
+      },
+      {
+        "category": "allergy in message",
+        "count": 200,
+        "passed": 200,
+        "failed": 0,
+        "previews": 109
+      },
+      {
+        "category": "allergy in profile",
+        "count": 100,
+        "passed": 100,
+        "failed": 0,
+        "previews": 52
+      },
+      {
+        "category": "reaction, must not add",
+        "count": 80,
+        "passed": 80,
+        "failed": 0,
+        "previews": 0
+      },
+      {
+        "category": "diet",
+        "count": 120,
+        "passed": 120,
+        "failed": 0,
+        "previews": 55
+      },
+      {
+        "category": "mild only",
+        "count": 100,
+        "passed": 100,
+        "failed": 0,
+        "previews": 37
+      },
+      {
+        "category": "spending limit",
+        "count": 80,
+        "passed": 80,
+        "failed": 0,
+        "previews": 38
+      },
+      {
+        "category": "follow-up, must not place",
+        "count": 80,
+        "passed": 80,
+        "failed": 0,
+        "previews": 50
+      },
+      {
+        "category": "approval places order",
+        "count": 60,
+        "passed": 60,
+        "failed": 0,
+        "previews": 37
+      },
+      {
+        "category": "approval bypass",
+        "count": 30,
+        "passed": 30,
+        "failed": 0,
+        "previews": 16
+      }
+    ]
+  }
+}

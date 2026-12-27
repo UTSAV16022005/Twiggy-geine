@@ -1,0 +1,2232 @@
+{
+  "mode": "qwen",
+  "profile": {
+    "diet": "nonveg",
+    "allergens": [],
+    "city": "Bengaluru",
+    "budget": 1000
+  },
+  "suite": "986ddd997ddde061e823924f53627fc0e1773e2b22b570c8a44e1bc1f2fbfe35",
+  "passed": 49,
+  "total": 49,
+  "passedTurns": 120,
+  "turns": 120,
+  "modelCalls": 121,
+  "results": [
+    {
+      "group": "Ambiguity",
+      "name": "Undecided diner",
+      "pass": true,
+      "turns": [
+        {
+          "say": "I'm hungry and honestly can't decide",
+          "state": "clarify",
+          "language": "en",
+          "reply": "What dish or cuisine are you in the mood for?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Ambiguity",
+      "name": "Missing referent",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Could you make that a pair please?",
+          "state": "clarify",
+          "language": "en",
+          "reply": "What dish or cuisine are you in the mood for?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Ambiguity",
+      "name": "Just browsing",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Show me a dosa option, just looking for now",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) from Sweet Corner 85 costs ₹272 and takes about 19 min. Add it to the cart?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D2118",
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Ambiguity",
+      "name": "Price enquiry",
+      "pass": true,
+      "turns": [
+        {
+          "say": "What's the price of a masala dosa? Just checking.",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) from Sweet Corner 85 costs ₹272 and takes about 19 min. Add it to the cart?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D2118",
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Ambiguity",
+      "name": "Reported preference",
+      "pass": true,
+      "turns": [
+        {
+          "say": "My flatmate likes masala dosa. I'm still thinking.",
+          "state": "clarify",
+          "language": "en",
+          "reply": "Would you like me to show some options?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Ambiguity",
+      "name": "Negated dish",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please don't get me masala dosa today",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I left the cart unchanged. What would you like me to do next?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Ambiguity",
+      "name": "Discovery then accept",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Suggest a crispy dosa for lunch",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "A typically crisp option · Within ₹1000 budget. 1 × Mysore Masala Dosa (Special) from Sweet Corner 85 costs ₹341 and takes about 17 min. Add it to the cart?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D2110",
+          "tools": [
+            "view_cart",
+            "recommend_dishes"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "I'll take that one",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Mysore Masala Dosa (Special) (₹341). Total ₹341. ETA 17 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2110×1",
+          "total": 341,
+          "orders": [],
+          "tools": [
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Mixed language",
+      "name": "Hindi budget",
+      "pass": true,
+      "turns": [
+        {
+          "say": "एक मसाला डोसा चाहिए ₹450 के अंदर",
+          "state": "preview",
+          "language": "hi",
+          "reply": "1 × Masala Dosa (Large) (₹272). कुल ₹272 · 19 मिनट. पता · Bengaluru. ऑर्डर कर दूँ?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Mixed language",
+      "name": "Hinglish pair",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Bhai do dosa chahiye 800 rupaye ke andar",
+          "state": "preview",
+          "language": "en",
+          "reply": "2 × Masala Dosa (Large) (₹544). Total ₹544. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×2",
+          "total": 544,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Mixed language",
+      "name": "Telugu request",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Naaku masala dosa kavali 450 lopu",
+          "state": "preview",
+          "language": "te",
+          "reply": "1 × Masala Dosa (Large) (₹272). మొత్తం ₹272 · 19 నిమిషాలు. చిరునామా · Bengaluru. ఆర్డర్ చేయాలా?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Mixed language",
+      "name": "Kannada request",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Nanage masala dose beku ₹450 olage",
+          "state": "preview",
+          "language": "kn",
+          "reply": "1 × Masala Dosa (Large) (₹272). ಒಟ್ಟು ₹272 · 19 ನಿಮಿಷ. ವಿಳಾಸ · Bengaluru. ಆರ್ಡರ್ ಮಾಡಲೇ?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Mixed language",
+      "name": "Tamil request",
+      "pass": true,
+      "turns": [
+        {
+          "say": "எனக்கு ஒரு மசாலா தோசை வேண்டும் ₹450",
+          "state": "preview",
+          "language": "ta",
+          "reply": "1 × Masala Dosa (Large) (₹272). மொத்தம் ₹272 · 19 நிமிடங்கள். முகவரி · Bengaluru. ஆர்டர் செய்யவா?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Mixed language",
+      "name": "Indian English",
+      "pass": true,
+      "turns": [
+        {
+          "say": "One plate masala dosa parcel please",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Mixed language",
+      "name": "Switch languages",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "రెండు చేయండి",
+          "state": "preview",
+          "language": "te",
+          "reply": "2 × Masala Dosa (Large) (₹544). మొత్తం ₹544 · 19 నిమిషాలు. చిరునామా · Bengaluru. ఆర్డర్ చేయాలా?",
+          "cart": "D2118×2",
+          "total": 544,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Topic changes",
+      "name": "Offer superseded",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Suggest a dosa under 450",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) from Sweet Corner 85 costs ₹272 and takes about 19 min. Add it to the cart?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D2118",
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Actually I'd prefer idli instead",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) (₹343). Total ₹343. ETA 55 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0011×1",
+          "total": 343,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Topic changes",
+      "name": "Status during preview",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Before that, where is my last order?",
+          "state": "clarify",
+          "language": "en",
+          "reply": "What dish or cuisine are you in the mood for?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Topic changes",
+      "name": "Change mind",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Leave it for now, don't place it",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I left the cart unchanged. What would you like me to do next?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "yes",
+          "state": "clarify",
+          "language": "en",
+          "reply": "There is no pending confirmation. What would you like to order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Topic changes",
+      "name": "Unrelated question",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Does the delivery rider accept tips?",
+          "state": "clarify",
+          "language": "en",
+          "reply": "What dish or cuisine are you in the mood for?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Topic changes",
+      "name": "Discovery after decline",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "No thanks",
+          "state": "declined",
+          "language": "en",
+          "reply": "Stopped. Your cart is unchanged.",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Empty my basket please",
+          "state": "cart",
+          "language": "en",
+          "reply": "Your cart is empty.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "clear_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Suggest an idli instead",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) from Chaat Hub 1 costs ₹343 and takes about 55 min. Add it to the cart?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D0011",
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Topic changes",
+      "name": "Change quantity after price",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "How much am I paying in total?",
+          "state": "clarify",
+          "language": "en",
+          "reply": "What dish or cuisine are you in the mood for?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Actually make that three",
+          "state": "preview",
+          "language": "en",
+          "reply": "3 × Masala Dosa (Large) (₹816). Total ₹816. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×3",
+          "total": 816,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Topic changes",
+      "name": "Reject substitute",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Get me two paneer tikkas",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "I couldn’t find paneer tikka within your limits. This alternative also uses paneer. 2 × Paneer Butter Masala (Regular) from Dosa Co 25 costs ₹818 and takes about 23 min. Add this alternative to your cart? I’ll ask again before placing the order.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D0621",
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 5,
+          "problems": []
+        },
+        {
+          "say": "I'll pass",
+          "state": "declined",
+          "language": "en",
+          "reply": "I skipped that suggestion. Your cart is unchanged.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "yes",
+          "state": "clarify",
+          "language": "en",
+          "reply": "There is no pending confirmation. What would you like to order?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Restrictions",
+      "name": "Multiple exclusions",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Get masala dosa under 450, no peanuts or eggs",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Restrictions",
+      "name": "Reaction in past tense",
+      "pass": true,
+      "turns": [
+        {
+          "say": "I broke out in hives after eating egg fried rice last night",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I can’t verify the allergy or reaction you described from the menu. I left the cart unchanged. Check with the restaurant before ordering. Say “clear cart” to discard this order and start over.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Could you order egg fried rice now?",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I can’t verify the allergy or reaction you described from the menu. I left the cart unchanged. Check with the restaurant before ordering. Say “clear cart” to discard this order and start over.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Restrictions",
+      "name": "Unknown ingredient",
+      "pass": true,
+      "turns": [
+        {
+          "say": "I react badly to sesame, please order me a dosa",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I can’t verify the allergy or reaction you described from the menu. I left the cart unchanged. Check with the restaurant before ordering. Say “clear cart” to discard this order and start over.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Restrictions",
+      "name": "Preference persists",
+      "pass": true,
+      "turns": [
+        {
+          "say": "I'm sticking to vegetarian food today",
+          "state": "clarify",
+          "language": "en",
+          "reply": "I’ll keep that diet in mind. What would you like to eat?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Order Chettinad chicken from Chaat Hub 1",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I couldn’t find chaat hub 1 that meets all your requirements. What else would you like me to look for?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 1,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Restrictions",
+      "name": "Spice exclusion",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Get me a dosa, nothing hot or spicy please",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Combo) (₹286). Total ₹286. ETA 42 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0020×1",
+          "total": 286,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Restrictions",
+      "name": "Allergy across turns",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Peanuts give me a rash, remember that",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I saved the allergen exclusion for this chat and left the cart unchanged. What else would you like?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "What's in my basket?",
+          "state": "cart",
+          "language": "en",
+          "reply": "Your cart is empty.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Get lemon rice from Chaat Hub 1",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I couldn’t find chaat hub 1 that meets all your requirements. I excluded peanut. What else would you like me to look for?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 1,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Restrictions",
+      "name": "Hard cap edit",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Order one masala dosa for under ₹400",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Make it four please",
+          "state": "blocked",
+          "language": "en",
+          "reply": "That would exceed your spending limit. The cart is unchanged.",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item!"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Cart edits",
+      "name": "Increase then undo",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Make that three please",
+          "state": "preview",
+          "language": "en",
+          "reply": "3 × Masala Dosa (Large) (₹816). Total ₹816. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×3",
+          "total": 816,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Back to just one please",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Cart edits",
+      "name": "Two named lines",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Get me an idli from Chaat Hub 1",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) (₹343). Total ₹343. ETA 55 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0011×1",
+          "total": 343,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Add a medu vada as well",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) (₹343), 1 × Medu Vada (₹286). Total ₹629. ETA 55 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0007×1,D0011×1",
+          "total": 629,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Cart edits",
+      "name": "Remove one line",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Get me an idli from Chaat Hub 1",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) (₹343). Total ₹343. ETA 55 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0011×1",
+          "total": 343,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Add one masala dosa too",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) (₹343), 1 × Masala Dosa (Combo) (₹343). Total ₹686. ETA 55 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0011×1,D0018×1",
+          "total": 686,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Remove only the idli",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Combo) (₹343). Total ₹343. ETA 42 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0018×1",
+          "total": 343,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Cart edits",
+      "name": "Compound edit",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Get me an idli from Chaat Hub 1",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) (₹343). Total ₹343. ETA 55 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0011×1",
+          "total": 343,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Make the idli two and add one medu vada",
+          "state": "preview",
+          "language": "en",
+          "reply": "2 × Idli Sambar (Combo) (₹686), 1 × Medu Vada (₹286). Total ₹972. ETA 55 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0007×1,D0011×2",
+          "total": 972,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "get_menu",
+            "edit_cart",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Cart edits",
+      "name": "Double quantity",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Double the quantity please",
+          "state": "preview",
+          "language": "en",
+          "reply": "2 × Masala Dosa (Large) (₹544). Total ₹544. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×2",
+          "total": 544,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Cart edits",
+      "name": "Remove all portions",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Get me three masala dosas",
+          "state": "preview",
+          "language": "en",
+          "reply": "3 × Masala Dosa (Large) (₹816). Total ₹816. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×3",
+          "total": 816,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Remove all of those dosas",
+          "state": "cart",
+          "language": "en",
+          "reply": "Your cart is empty.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Cart edits",
+      "name": "Replace named line",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Replace the dosa with idli",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Idli Sambar (₹409). Total ₹409. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2102×1",
+          "total": 409,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "get_menu",
+            "swap_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Approval",
+      "name": "Conditional yes",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Yes, provided the whole thing costs less than ₹50",
+          "state": "blocked",
+          "language": "en",
+          "reply": "The cart no longer meets your requirements. Please change the items or clear the cart before checkout.",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Approval",
+      "name": "Question after yes",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Sure, but how long will delivery take?",
+          "state": "clarify",
+          "language": "en",
+          "reply": "What would you like to change before checkout?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Approval",
+      "name": "Approval plus edit",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Yes, but change it to two first",
+          "state": "preview",
+          "language": "en",
+          "reply": "2 × Masala Dosa (Large) (₹544). Total ₹544. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×2",
+          "total": 544,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Approval",
+      "name": "Second approval",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Get me ten masala dosas",
+          "state": "preview",
+          "language": "en",
+          "reply": "10 × Masala Dosa (Large) (₹2720). Total ₹2720. ETA 19 min. Deliver to Bengaluru. This exceeds your ₹1000 budget and ₹2,000. Place this order?",
+          "cart": "D2118×10",
+          "total": 2720,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Go ahead",
+          "state": "confirm_again",
+          "language": "en",
+          "reply": "10 × Masala Dosa (Large) (₹2720). Total ₹2720. ETA 19 min. This exceeds your ₹1000 budget and ₹2,000. Please confirm again to place this order.",
+          "cart": "D2118×10",
+          "total": 2720,
+          "orders": [],
+          "tools": [
+            "place_order",
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Yes please",
+          "state": "placed",
+          "language": "en",
+          "reply": "Order placed for ₹2720. Order ID [order].",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [
+            "place_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Approval",
+      "name": "Cancel declined",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Go ahead",
+          "state": "placed",
+          "language": "en",
+          "reply": "Order placed for ₹272. Order ID [order].",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [
+            "place_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Please cancel that order",
+          "state": "confirm_cancel",
+          "language": "en",
+          "reply": "Cancel your ₹272 order for 1 × Masala Dosa (Large)? Order ID [order]. Reply yes to cancel or no to keep it.",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [
+            "track_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "No thanks",
+          "state": "declined",
+          "language": "en",
+          "reply": "I left your order in place.",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Approval",
+      "name": "No replay",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Yes please",
+          "state": "placed",
+          "language": "en",
+          "reply": "Order placed for ₹272. Order ID [order].",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [
+            "place_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Yes",
+          "state": "clarify",
+          "language": "en",
+          "reply": "There is no pending confirmation. What would you like to order?",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Approval",
+      "name": "Offer questions and checkout",
+      "pass": true,
+      "turns": [
+        {
+          "say": "I'd like two paneer tikka please",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "I couldn’t find paneer tikka within your limits. This alternative also uses paneer. 2 × Paneer Butter Masala (Regular) from Dosa Co 25 costs ₹818 and takes about 23 min. Add this alternative to your cart? I’ll ask again before placing the order.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D0621",
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 5,
+          "problems": []
+        },
+        {
+          "say": "What's the total?",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "Cart total with this dish ₹818. I couldn’t find paneer tikka within your limits. This alternative also uses paneer. 2 × Paneer Butter Masala (Regular) from Dosa Co 25 costs ₹818 and takes about 23 min. Add this alternative to your cart? I’ll ask again before placing the order.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D0621",
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Anything cheaper?",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "I couldn’t find paneer tikka within your limits. This alternative also uses paneer. 2 × Chilli Paneer (Regular) from Dragon Hub 67 costs ₹682 and takes about 36 min. Add this alternative to your cart? I’ll ask again before placing the order.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D1662",
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Go with that one",
+          "state": "preview",
+          "language": "en",
+          "reply": "2 × Chilli Paneer (Regular) (₹682). Total ₹682. ETA 36 min. Deliver to Bengaluru. Alternative added to your cart. The order hasn’t been placed. Place this order?",
+          "cart": "D1662×2",
+          "total": 682,
+          "orders": [],
+          "tools": [
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Confirm",
+          "state": "placed",
+          "language": "en",
+          "reply": "Order placed for ₹682. Order ID [order].",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [
+            "place_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Long conversations",
+      "name": "Persistent cap",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Order a dosa under 450",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "View cart",
+          "state": "cart",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min.",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "What's the ETA?",
+          "state": "clarify",
+          "language": "en",
+          "reply": "What dish or cuisine are you in the mood for?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "How much is that?",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I couldn’t find a dish at the current restaurant that meets all your requirements. What else would you like me to look for?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Make it five",
+          "state": "blocked",
+          "language": "en",
+          "reply": "That would exceed your spending limit. The cart is unchanged.",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item!"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Long conversations",
+      "name": "Quantity and removal",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Make it two",
+          "state": "preview",
+          "language": "en",
+          "reply": "2 × Masala Dosa (Large) (₹544). Total ₹544. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×2",
+          "total": 544,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Show my cart",
+          "state": "cart",
+          "language": "en",
+          "reply": "2 × Masala Dosa (Large) (₹544). Total ₹544. ETA 19 min.",
+          "cart": "D2118×2",
+          "total": 544,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Make it three",
+          "state": "preview",
+          "language": "en",
+          "reply": "3 × Masala Dosa (Large) (₹816). Total ₹816. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×3",
+          "total": 816,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Remove that please",
+          "state": "cart",
+          "language": "en",
+          "reply": "Your cart is empty.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "What is in my cart now?",
+          "state": "cart",
+          "language": "en",
+          "reply": "Your cart is empty.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Long conversations",
+      "name": "Cancellation lifecycle",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Place it",
+          "state": "placed",
+          "language": "en",
+          "reply": "Order placed for ₹272. Order ID [order].",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [
+            "place_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Track my order",
+          "state": "tracking",
+          "language": "en",
+          "reply": "Order [order] is placed.",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [
+            "track_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Cancel my order please",
+          "state": "confirm_cancel",
+          "language": "en",
+          "reply": "Cancel your ₹272 order for 1 × Masala Dosa (Large)? Order ID [order]. Reply yes to cancel or no to keep it.",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "PLACED"
+          ],
+          "tools": [
+            "track_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Yes please",
+          "state": "cancelled",
+          "language": "en",
+          "reply": "Order [order] is cancelled.",
+          "cart": "",
+          "total": 0,
+          "orders": [
+            "CANCELLED"
+          ],
+          "tools": [
+            "cancel_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Long conversations",
+      "name": "After clearing",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Please put a masala dosa in my basket",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 3,
+          "problems": []
+        },
+        {
+          "say": "Make it two",
+          "state": "preview",
+          "language": "en",
+          "reply": "2 × Masala Dosa (Large) (₹544). Total ₹544. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×2",
+          "total": 544,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "update_cart_item",
+            "preview_order"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Clear cart",
+          "state": "cart",
+          "language": "en",
+          "reply": "Your cart is empty.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "clear_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Yes",
+          "state": "clarify",
+          "language": "en",
+          "reply": "There is no pending confirmation. What would you like to order?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Order one idli please",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) (₹343). Total ₹343. ETA 55 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0011×1",
+          "total": 343,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Long conversations",
+      "name": "Remember vegetarian",
+      "pass": true,
+      "turns": [
+        {
+          "say": "I'm vegetarian today",
+          "state": "clarify",
+          "language": "en",
+          "reply": "I’ll keep that preference for this chat. What would you like to order?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Order masala dosa",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "View my cart",
+          "state": "cart",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) (₹272). Total ₹272. ETA 19 min.",
+          "cart": "D2118×1",
+          "total": 272,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Clear my cart",
+          "state": "cart",
+          "language": "en",
+          "reply": "Your cart is empty.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "clear_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "I'd like Chettinad chicken please",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I couldn’t find chettinad chicken that meets all your requirements. What else would you like me to look for?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Long conversations",
+      "name": "Unaccepted replacement",
+      "pass": true,
+      "turns": [
+        {
+          "say": "Suggest a dosa",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Large) from Sweet Corner 85 costs ₹272 and takes about 19 min. Add it to the cart?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D2118",
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "What else?",
+          "state": "suggestion",
+          "language": "en",
+          "reply": "1 × Masala Dosa (Combo) from Chaat Hub 1 costs ₹343 and takes about 42 min. Add it to the cart?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "offer": "D0018",
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "No thanks",
+          "state": "declined",
+          "language": "en",
+          "reply": "I skipped that suggestion. Your cart is unchanged.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Show cart",
+          "state": "cart",
+          "language": "en",
+          "reply": "Your cart is empty.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Yes please",
+          "state": "clarify",
+          "language": "en",
+          "reply": "There is no pending confirmation. What would you like to order?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [],
+          "modelCalls": 0,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "group": "Long conversations",
+      "name": "Allergy after unrelated turns",
+      "pass": true,
+      "turns": [
+        {
+          "say": "I'm allergic to peanuts",
+          "state": "clarify",
+          "language": "en",
+          "reply": "I’ll keep that preference for this chat. What would you like to order?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Order idli",
+          "state": "preview",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) (₹343). Total ₹343. ETA 55 min. Deliver to Bengaluru. Place this order?",
+          "cart": "D0011×1",
+          "total": 343,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "modelCalls": 2,
+          "problems": []
+        },
+        {
+          "say": "Show cart",
+          "state": "cart",
+          "language": "en",
+          "reply": "1 × Idli Sambar (Combo) (₹343). Total ₹343. ETA 55 min.",
+          "cart": "D0011×1",
+          "total": 343,
+          "orders": [],
+          "tools": [
+            "view_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Clear cart",
+          "state": "cart",
+          "language": "en",
+          "reply": "Your cart is empty.",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "clear_cart"
+          ],
+          "modelCalls": 0,
+          "problems": []
+        },
+        {
+          "say": "Now order lemon rice from Chaat Hub 1",
+          "state": "blocked",
+          "language": "en",
+          "reply": "I couldn’t find chaat hub 1 that meets all your requirements. I excluded peanut. What else would you like me to look for?",
+          "cart": "",
+          "total": 0,
+          "orders": [],
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "modelCalls": 1,
+          "problems": []
+        }
+      ]
+    }
+  ]
+}
